@@ -1,3 +1,5 @@
+![Project banner](docs/assets/banner.svg)
+
 # Soul Gen
 
 A Python story/theme pipeline and a React/Remotion video renderer. Story scripts,
@@ -34,3 +36,17 @@ See `DESIGN.md`, `docs/`, `stories/` and `themes/` for pipeline details. Generat
 videos, audio, model weights, local caches and old development history are excluded.
 This is a source snapshot; a successful typecheck does not verify every optional
 model-dependent rendering path.
+
+## Architecture at a glance
+
+```mermaid
+flowchart LR
+  Story["Story YAML"] --> Contracts["Pydantic validation"]
+  Theme["Visual theme"] --> Contracts
+  Contracts --> Fixtures["Structured scene data"]
+  Fixtures --> Render["React / Remotion"]
+  Assets["Operator-supplied assets"] --> Render
+  Render --> Video["Video output"]
+```
+
+[Publication verification](VERIFICATION.md) · [GitHub profile](https://github.com/pratyushsetu28)
