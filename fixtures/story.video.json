@@ -1,0 +1,1298 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "theme": {
+  "version": 1,
+  "id": "story-time",
+  "identity": {
+   "series_name": "Story Time",
+   "audience": "children 4-8, often watching with a parent",
+   "voice_notes": "Sing-song and warm. Short lines that land on the rhyme. Never rush the last word of a couplet -- the rhyme is the joke, give it room.\n",
+   "domain_hint": "children's stories and nursery rhymes",
+   "forbidden_moves": [
+    "never frighten: no peril without an immediate resolution",
+    "no sarcasm or irony -- young children read it as meanness",
+    "no moral lecture at the end; let the story carry it"
+   ],
+   "example_titles": [
+    "The Little Cloud Who Could Not Rain",
+    "Mira and the Moon Kite"
+   ],
+   "tts_profile": {
+    "blend": [
+     {
+      "voice": "af_nicole",
+      "weight": 0.55
+     },
+     {
+      "voice": "af_heart",
+      "weight": 0.45
+     }
+    ],
+    "voice": null,
+    "speed": 0.86,
+    "pause": 0.75
+   }
+  },
+  "skin": {
+   "ground": {
+    "base": "#FFF6E4",
+    "texture": "toothed",
+    "textureOpacity": 0.22,
+    "vignette": 0.06,
+    "grainSeed": 4242
+   },
+   "palette": {
+    "fillAlpha": 0.22,
+    "cvdSafeBy": "hue",
+    "roles": {
+     "neutral": "#3B2A20",
+     "subject": "#1B6FB8",
+     "villain": "#C0392B",
+     "hero": "#0F7B8A",
+     "emphasis": "#E67E00",
+     "quantity": "#7D3C98",
+     "contrastA": "#1B6FB8",
+     "contrastB": "#E67E00",
+     "muted": "#9A8B7A",
+     "accent": "#D81B60",
+     "surface": "#6B5545",
+     "warning": "#B7791F"
+    }
+   },
+   "ink": {
+    "color": "#3B2A20",
+    "widthScale": 1.45,
+    "roughness": 1.5,
+    "bowing": 1.6,
+    "jitterSeed": 7,
+    "pressureVariance": 0.35
+   },
+   "type": {
+    "display": {
+     "family": "Baloo 2",
+     "weight": 800,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.1
+    },
+    "body": {
+     "family": "Quicksand",
+     "weight": 600,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.15
+    },
+    "mono": {
+     "family": "Baloo 2",
+     "weight": 700,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "captionStyle": {
+     "backing": "plate",
+     "activeRole": "accent",
+     "spokenOpacity": 1.0,
+     "upcomingOpacity": 0.42,
+     "maxLines": 2,
+     "fontSize": 40
+    }
+   },
+   "motion": {
+    "drawFraction": 0.62,
+    "dwellGap": 0.05,
+    "easing": "springLoose",
+    "penNib": true,
+    "cameraIntensity": 0.75,
+    "parallaxDepth": 0.6
+   },
+   "transitions": {
+    "default": {
+     "kind": "paperSlide",
+     "durationMs": 320,
+     "direction": null
+    },
+    "allowed": [
+     "cut",
+     "paperSlide",
+     "inkWipe",
+     "maskGrow",
+     "crossDissolve",
+     "pageTurn"
+    ],
+    "byBeatPair": {
+     "villain->reframe": {
+      "kind": "pageTurn",
+      "durationMs": 420,
+      "direction": null
+     }
+    }
+   },
+   "assets": {
+    "providers": [
+     "local"
+    ],
+    "allowed_licenses": [
+     "CC0",
+     "CC-BY",
+     "CC-BY-SA",
+     "public-domain",
+     "operator-owned"
+    ],
+    "allow_generated_photo": false,
+    "photo_treatment": "full",
+    "photo_frame": "polaroid",
+    "illustration_style_prompt": "loose ink sketch, single weight line, off-white paper, no shading",
+    "max_photos_per_video": 3,
+    "max_photo_fraction": 0.25,
+    "showCredit": true
+   }
+  },
+  "roles": {
+   "neutral": {
+    "ink": "#3B2A20",
+    "fill": "#3B2A2038",
+    "label": "#3B2A20"
+   },
+   "subject": {
+    "ink": "#1B6FB8",
+    "fill": "#1B6FB838",
+    "label": "#1A69AF"
+   },
+   "villain": {
+    "ink": "#C0392B",
+    "fill": "#C0392B38",
+    "label": "#B63629"
+   },
+   "hero": {
+    "ink": "#0F7B8A",
+    "fill": "#0F7B8A38",
+    "label": "#0E6F7C"
+   },
+   "emphasis": {
+    "ink": "#E67E00",
+    "fill": "#E67E0038",
+    "label": "#965200"
+   },
+   "quantity": {
+    "ink": "#7D3C98",
+    "fill": "#7D3C9838",
+    "label": "#7D3C98"
+   },
+   "contrastA": {
+    "ink": "#1B6FB8",
+    "fill": "#1B6FB838",
+    "label": "#1A69AF"
+   },
+   "contrastB": {
+    "ink": "#E67E00",
+    "fill": "#E67E0038",
+    "label": "#965200"
+   },
+   "muted": {
+    "ink": "#9A8B7A",
+    "fill": "#9A8B7A38",
+    "label": "#74685C"
+   },
+   "accent": {
+    "ink": "#D81B60",
+    "fill": "#D81B6038",
+    "label": "#C21856"
+   },
+   "surface": {
+    "ink": "#6B5545",
+    "fill": "#6B554538",
+    "label": "#6B5545"
+   },
+   "warning": {
+    "ink": "#B7791F",
+    "fill": "#B7791F38",
+    "label": "#895B17"
+   }
+  },
+  "warnings": []
+ },
+ "audio": "audio/story.wav",
+ "audio_duration": 60.389,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 7.909,
+   "caption": "High on a hill where the tall grass grows, a small grey cloud drifted slow.",
+   "headline": "The Little Cloud",
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 250,
+     "y": 430,
+     "w": 620,
+     "h": 450,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "circle",
+     "x": 560,
+     "y": 650,
+     "w": 520,
+     "h": 400,
+     "role": "subject",
+     "at": 3.4
+    }
+   ],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 7.909,
+   "end": 19.695,
+   "caption": "The other clouds poured. They rumbled and spun. But our little cloud? Not a drop. Not one.",
+   "headline": "But it could not rain",
+   "layers": [
+    {
+     "src": "story/sky_grey.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/rain.png",
+     "depth": 0.3,
+     "x": -420,
+     "y": 300,
+     "w": 760,
+     "h": 700,
+     "motion": "fall",
+     "opacity": 0.9
+    },
+    {
+     "src": "story/cloud_sad.png",
+     "depth": 0.5,
+     "x": 340,
+     "y": 560,
+     "w": 600,
+     "h": 440,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "underline",
+     "x": 640,
+     "y": 1080,
+     "w": 420,
+     "role": "villain",
+     "at": 4.2
+    }
+   ],
+   "cameraPush": 0.2
+  },
+  {
+   "start": 19.695,
+   "end": 28.012,
+   "caption": "The garden went brown and the river ran thin. The flowers all drooped and gave up within.",
+   "headline": "The garden went brown",
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_sad.png",
+     "depth": 0.45,
+     "x": 300,
+     "y": 400,
+     "w": 540,
+     "h": 400,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "arrow",
+     "x": 620,
+     "y": 1240,
+     "w": 240,
+     "h": 200,
+     "role": "villain",
+     "at": 4.0
+    }
+   ],
+   "cameraPush": 0.45
+  },
+  {
+   "start": 28.012,
+   "end": 36.803,
+   "caption": "A girl named Mira climbed up the hill. She said: you are not empty. You are only still.",
+   "headline": "Then Mira looked up",
+   "layers": [
+    {
+     "src": "story/sky_dusk.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 380,
+     "y": 380,
+     "w": 560,
+     "h": 420,
+     "motion": "bob"
+    },
+    {
+     "src": "story/girl_point.png",
+     "depth": 0.85,
+     "x": 180,
+     "y": 1000,
+     "w": 420,
+     "h": 780,
+     "motion": "riseIn",
+     "delay": 0.3
+    }
+   ],
+   "ink": [
+    {
+     "kind": "heart",
+     "x": 800,
+     "y": 980,
+     "w": 190,
+     "role": "accent",
+     "at": 4.6
+    }
+   ],
+   "cameraPush": 0.25
+  },
+  {
+   "start": 36.803,
+   "end": 44.989,
+   "caption": "She showed it to gather the mist from the sea, to hold it, and hug it, and count up to three.",
+   "headline": "She taught it to breathe",
+   "layers": [
+    {
+     "src": "story/sky_dusk.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/girl_stand.png",
+     "depth": 0.85,
+     "x": 120,
+     "y": 1020,
+     "w": 400,
+     "h": 750,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.45,
+     "x": 400,
+     "y": 470,
+     "w": 620,
+     "h": 460,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "sparkle",
+     "x": 700,
+     "y": 700,
+     "w": 300,
+     "role": "emphasis",
+     "at": 3.0
+    },
+    {
+     "kind": "sparkle",
+     "x": 430,
+     "y": 830,
+     "w": 220,
+     "role": "emphasis",
+     "at": 4.4
+    }
+   ],
+   "cameraPush": 0.2
+  },
+  {
+   "start": 44.989,
+   "end": 53.239,
+   "caption": "A wobble, a shiver, a rumble, a shout, and a hundred bright raindrops came tumbling out!",
+   "headline": "And then it rained!",
+   "layers": [
+    {
+     "src": "story/sky_grey.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.45,
+     "x": 290,
+     "y": 380,
+     "w": 640,
+     "h": 470,
+     "motion": "bob"
+    },
+    {
+     "src": "story/rain.png",
+     "depth": 0.3,
+     "x": 60,
+     "y": 700,
+     "w": 1000,
+     "h": 900,
+     "motion": "fall"
+    },
+    {
+     "src": "story/girl_cheer.png",
+     "depth": 0.9,
+     "x": 620,
+     "y": 1060,
+     "w": 400,
+     "h": 740,
+     "motion": "popIn",
+     "delay": 0.8
+    }
+   ],
+   "ink": [
+    {
+     "kind": "sparkle",
+     "x": 250,
+     "y": 900,
+     "w": 320,
+     "role": "hero",
+     "at": 2.6
+    }
+   ],
+   "cameraPush": 0.5
+  },
+  {
+   "start": 53.239,
+   "end": 60.389,
+   "caption": "So if you feel small and you cannot yet see, you are not empty. You are still becoming me.",
+   "headline": "You are not empty",
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 340,
+     "w": 1240,
+     "h": 1560,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 260,
+     "w": 1240,
+     "h": 1800,
+     "motion": "none"
+    },
+    {
+     "src": "story/rainbow.png",
+     "depth": 0.2,
+     "x": 0,
+     "y": 480,
+     "w": 1080,
+     "h": 620,
+     "motion": "riseIn",
+     "delay": 0.4
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.45,
+     "x": 130,
+     "y": 430,
+     "w": 520,
+     "h": 390,
+     "motion": "bob"
+    },
+    {
+     "src": "story/girl_cheer.png",
+     "depth": 0.9,
+     "x": 600,
+     "y": 1030,
+     "w": 420,
+     "h": 780,
+     "motion": "riseIn",
+     "delay": 0.9
+    }
+   ],
+   "ink": [
+    {
+     "kind": "heart",
+     "x": 540,
+     "y": 1500,
+     "w": 220,
+     "role": "accent",
+     "at": 5.0
+    }
+   ],
+   "cameraPush": 0.4
+  }
+ ],
+ "words": [
+  {
+   "word": "High",
+   "start": 0.0,
+   "end": 0.49
+  },
+  {
+   "word": "on",
+   "start": 0.49,
+   "end": 0.981
+  },
+  {
+   "word": "a",
+   "start": 0.981,
+   "end": 1.471
+  },
+  {
+   "word": "hill",
+   "start": 1.471,
+   "end": 1.961
+  },
+  {
+   "word": "where",
+   "start": 1.961,
+   "end": 2.452
+  },
+  {
+   "word": "the",
+   "start": 2.452,
+   "end": 2.942
+  },
+  {
+   "word": "tall",
+   "start": 2.942,
+   "end": 3.433
+  },
+  {
+   "word": "grass",
+   "start": 3.433,
+   "end": 3.923
+  },
+  {
+   "word": "grows,",
+   "start": 3.923,
+   "end": 4.413
+  },
+  {
+   "word": "a",
+   "start": 4.413,
+   "end": 4.904
+  },
+  {
+   "word": "small",
+   "start": 4.904,
+   "end": 5.394
+  },
+  {
+   "word": "grey",
+   "start": 5.394,
+   "end": 5.884
+  },
+  {
+   "word": "cloud",
+   "start": 5.884,
+   "end": 6.375
+  },
+  {
+   "word": "drifted",
+   "start": 6.375,
+   "end": 6.865
+  },
+  {
+   "word": "slow.",
+   "start": 6.865,
+   "end": 7.355
+  },
+  {
+   "word": "The",
+   "start": 7.909,
+   "end": 8.554
+  },
+  {
+   "word": "other",
+   "start": 8.554,
+   "end": 9.199
+  },
+  {
+   "word": "clouds",
+   "start": 9.199,
+   "end": 9.843
+  },
+  {
+   "word": "poured.",
+   "start": 9.843,
+   "end": 10.488
+  },
+  {
+   "word": "They",
+   "start": 10.488,
+   "end": 11.133
+  },
+  {
+   "word": "rumbled",
+   "start": 11.133,
+   "end": 11.778
+  },
+  {
+   "word": "and",
+   "start": 11.778,
+   "end": 12.422
+  },
+  {
+   "word": "spun.",
+   "start": 12.422,
+   "end": 13.067
+  },
+  {
+   "word": "But",
+   "start": 13.067,
+   "end": 13.712
+  },
+  {
+   "word": "our",
+   "start": 13.712,
+   "end": 14.357
+  },
+  {
+   "word": "little",
+   "start": 14.357,
+   "end": 15.001
+  },
+  {
+   "word": "cloud?",
+   "start": 15.001,
+   "end": 15.646
+  },
+  {
+   "word": "Not",
+   "start": 15.646,
+   "end": 16.291
+  },
+  {
+   "word": "a",
+   "start": 16.291,
+   "end": 16.936
+  },
+  {
+   "word": "drop.",
+   "start": 16.936,
+   "end": 17.58
+  },
+  {
+   "word": "Not",
+   "start": 17.58,
+   "end": 18.225
+  },
+  {
+   "word": "one.",
+   "start": 18.225,
+   "end": 18.87
+  },
+  {
+   "word": "The",
+   "start": 19.695,
+   "end": 20.15
+  },
+  {
+   "word": "garden",
+   "start": 20.15,
+   "end": 20.605
+  },
+  {
+   "word": "went",
+   "start": 20.605,
+   "end": 21.06
+  },
+  {
+   "word": "brown",
+   "start": 21.06,
+   "end": 21.515
+  },
+  {
+   "word": "and",
+   "start": 21.515,
+   "end": 21.97
+  },
+  {
+   "word": "the",
+   "start": 21.97,
+   "end": 22.425
+  },
+  {
+   "word": "river",
+   "start": 22.425,
+   "end": 22.88
+  },
+  {
+   "word": "ran",
+   "start": 22.88,
+   "end": 23.335
+  },
+  {
+   "word": "thin.",
+   "start": 23.335,
+   "end": 23.79
+  },
+  {
+   "word": "The",
+   "start": 23.79,
+   "end": 24.245
+  },
+  {
+   "word": "flowers",
+   "start": 24.245,
+   "end": 24.7
+  },
+  {
+   "word": "all",
+   "start": 24.7,
+   "end": 25.155
+  },
+  {
+   "word": "drooped",
+   "start": 25.155,
+   "end": 25.61
+  },
+  {
+   "word": "and",
+   "start": 25.61,
+   "end": 26.065
+  },
+  {
+   "word": "gave",
+   "start": 26.065,
+   "end": 26.52
+  },
+  {
+   "word": "up",
+   "start": 26.52,
+   "end": 26.975
+  },
+  {
+   "word": "within.",
+   "start": 26.975,
+   "end": 27.43
+  },
+  {
+   "word": "A",
+   "start": 28.012,
+   "end": 28.466
+  },
+  {
+   "word": "girl",
+   "start": 28.466,
+   "end": 28.92
+  },
+  {
+   "word": "named",
+   "start": 28.92,
+   "end": 29.375
+  },
+  {
+   "word": "Mira",
+   "start": 29.375,
+   "end": 29.829
+  },
+  {
+   "word": "climbed",
+   "start": 29.829,
+   "end": 30.283
+  },
+  {
+   "word": "up",
+   "start": 30.283,
+   "end": 30.737
+  },
+  {
+   "word": "the",
+   "start": 30.737,
+   "end": 31.191
+  },
+  {
+   "word": "hill.",
+   "start": 31.191,
+   "end": 31.646
+  },
+  {
+   "word": "She",
+   "start": 31.646,
+   "end": 32.1
+  },
+  {
+   "word": "said:",
+   "start": 32.1,
+   "end": 32.554
+  },
+  {
+   "word": "you",
+   "start": 32.554,
+   "end": 33.008
+  },
+  {
+   "word": "are",
+   "start": 33.008,
+   "end": 33.462
+  },
+  {
+   "word": "not",
+   "start": 33.462,
+   "end": 33.917
+  },
+  {
+   "word": "empty.",
+   "start": 33.917,
+   "end": 34.371
+  },
+  {
+   "word": "You",
+   "start": 34.371,
+   "end": 34.825
+  },
+  {
+   "word": "are",
+   "start": 34.825,
+   "end": 35.279
+  },
+  {
+   "word": "only",
+   "start": 35.279,
+   "end": 35.733
+  },
+  {
+   "word": "still.",
+   "start": 35.733,
+   "end": 36.188
+  },
+  {
+   "word": "She",
+   "start": 36.803,
+   "end": 37.166
+  },
+  {
+   "word": "showed",
+   "start": 37.166,
+   "end": 37.528
+  },
+  {
+   "word": "it",
+   "start": 37.528,
+   "end": 37.891
+  },
+  {
+   "word": "to",
+   "start": 37.891,
+   "end": 38.253
+  },
+  {
+   "word": "gather",
+   "start": 38.253,
+   "end": 38.616
+  },
+  {
+   "word": "the",
+   "start": 38.616,
+   "end": 38.978
+  },
+  {
+   "word": "mist",
+   "start": 38.978,
+   "end": 39.341
+  },
+  {
+   "word": "from",
+   "start": 39.341,
+   "end": 39.703
+  },
+  {
+   "word": "the",
+   "start": 39.703,
+   "end": 40.066
+  },
+  {
+   "word": "sea,",
+   "start": 40.066,
+   "end": 40.428
+  },
+  {
+   "word": "to",
+   "start": 40.428,
+   "end": 40.791
+  },
+  {
+   "word": "hold",
+   "start": 40.791,
+   "end": 41.153
+  },
+  {
+   "word": "it,",
+   "start": 41.153,
+   "end": 41.516
+  },
+  {
+   "word": "and",
+   "start": 41.516,
+   "end": 41.878
+  },
+  {
+   "word": "hug",
+   "start": 41.878,
+   "end": 42.241
+  },
+  {
+   "word": "it,",
+   "start": 42.241,
+   "end": 42.603
+  },
+  {
+   "word": "and",
+   "start": 42.603,
+   "end": 42.966
+  },
+  {
+   "word": "count",
+   "start": 42.966,
+   "end": 43.328
+  },
+  {
+   "word": "up",
+   "start": 43.328,
+   "end": 43.691
+  },
+  {
+   "word": "to",
+   "start": 43.691,
+   "end": 44.053
+  },
+  {
+   "word": "three.",
+   "start": 44.053,
+   "end": 44.416
+  },
+  {
+   "word": "A",
+   "start": 44.989,
+   "end": 45.469
+  },
+  {
+   "word": "wobble,",
+   "start": 45.469,
+   "end": 45.948
+  },
+  {
+   "word": "a",
+   "start": 45.948,
+   "end": 46.428
+  },
+  {
+   "word": "shiver,",
+   "start": 46.428,
+   "end": 46.907
+  },
+  {
+   "word": "a",
+   "start": 46.907,
+   "end": 47.387
+  },
+  {
+   "word": "rumble,",
+   "start": 47.387,
+   "end": 47.866
+  },
+  {
+   "word": "a",
+   "start": 47.866,
+   "end": 48.346
+  },
+  {
+   "word": "shout,",
+   "start": 48.346,
+   "end": 48.825
+  },
+  {
+   "word": "and",
+   "start": 48.825,
+   "end": 49.305
+  },
+  {
+   "word": "a",
+   "start": 49.305,
+   "end": 49.784
+  },
+  {
+   "word": "hundred",
+   "start": 49.784,
+   "end": 50.264
+  },
+  {
+   "word": "bright",
+   "start": 50.264,
+   "end": 50.743
+  },
+  {
+   "word": "raindrops",
+   "start": 50.743,
+   "end": 51.223
+  },
+  {
+   "word": "came",
+   "start": 51.223,
+   "end": 51.702
+  },
+  {
+   "word": "tumbling",
+   "start": 51.702,
+   "end": 52.182
+  },
+  {
+   "word": "out!",
+   "start": 52.182,
+   "end": 52.662
+  },
+  {
+   "word": "So",
+   "start": 53.239,
+   "end": 53.589
+  },
+  {
+   "word": "if",
+   "start": 53.589,
+   "end": 53.939
+  },
+  {
+   "word": "you",
+   "start": 53.939,
+   "end": 54.289
+  },
+  {
+   "word": "feel",
+   "start": 54.289,
+   "end": 54.639
+  },
+  {
+   "word": "small",
+   "start": 54.639,
+   "end": 54.989
+  },
+  {
+   "word": "and",
+   "start": 54.989,
+   "end": 55.339
+  },
+  {
+   "word": "you",
+   "start": 55.339,
+   "end": 55.689
+  },
+  {
+   "word": "cannot",
+   "start": 55.689,
+   "end": 56.039
+  },
+  {
+   "word": "yet",
+   "start": 56.039,
+   "end": 56.389
+  },
+  {
+   "word": "see,",
+   "start": 56.389,
+   "end": 56.739
+  },
+  {
+   "word": "you",
+   "start": 56.739,
+   "end": 57.089
+  },
+  {
+   "word": "are",
+   "start": 57.089,
+   "end": 57.439
+  },
+  {
+   "word": "not",
+   "start": 57.439,
+   "end": 57.789
+  },
+  {
+   "word": "empty.",
+   "start": 57.789,
+   "end": 58.139
+  },
+  {
+   "word": "You",
+   "start": 58.139,
+   "end": 58.489
+  },
+  {
+   "word": "are",
+   "start": 58.489,
+   "end": 58.839
+  },
+  {
+   "word": "still",
+   "start": 58.839,
+   "end": 59.189
+  },
+  {
+   "word": "becoming",
+   "start": 59.189,
+   "end": 59.539
+  },
+  {
+   "word": "me.",
+   "start": 59.539,
+   "end": 59.888
+  }
+ ]
+}

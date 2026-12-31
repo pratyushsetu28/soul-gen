@@ -1,0 +1,899 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "story_id": "siliguri-corridor",
+ "title": "The 21 Kilometres Holding India Together",
+ "theme": {
+  "version": 1,
+  "id": "why-world",
+  "identity": {
+   "series_name": "Why The World Is Like That",
+   "audience": "curious adults who like knowing how things got this way",
+   "voice_notes": "Measured and confident, never breathless. State the puzzle, then resolve it. No \"you won't believe\" and no rhetorical questions the video does not answer. A viewer should be able to repeat the explanation to someone else afterward.\n",
+   "domain_hint": "history, geography, and why things are where they are",
+   "forbidden_moves": [
+    "no quotations unless verified against a primary source -- the famous ones (let them eat cake, cherry tree) are fabrications",
+    "no 'top N facts' listicles: that is where the slop is, and it is the format YouTube's inauthentic-content policy names",
+    "never state a contested claim as settled; say who disputes it",
+    "no round numbers presented as precise, no 'scientists say' without a who",
+    "do not repeat a myth even to debunk it in the hook -- the myth is what gets remembered"
+   ],
+   "example_titles": [
+    "Why does the US-Canada border have that one weird notch?",
+    "Why is Alaska's panhandle shaped like that?",
+    "Why do most old cities sit on the north bank?"
+   ],
+   "tts_profile": {
+    "blend": null,
+    "voice": "af_sky",
+    "speed": 1.0,
+    "pause": 0.45
+   }
+  },
+  "skin": {
+   "ground": {
+    "base": "#F4EFE4",
+    "texture": "paper",
+    "textureOpacity": 0.3,
+    "vignette": 0.16,
+    "grainSeed": 1847
+   },
+   "palette": {
+    "fillAlpha": 0.16,
+    "cvdSafeBy": "hue",
+    "roles": {
+     "neutral": "#23201C",
+     "subject": "#1F5673",
+     "villain": "#9E2B25",
+     "hero": "#2E6B4F",
+     "emphasis": "#B5651D",
+     "quantity": "#1F5673",
+     "contrastA": "#1F5673",
+     "contrastB": "#B5651D",
+     "muted": "#8A8175",
+     "accent": "#B5651D",
+     "surface": "#5E564B",
+     "warning": "#8A5A00"
+    }
+   },
+   "ink": {
+    "color": "#23201C",
+    "widthScale": 1.0,
+    "roughness": 1.1,
+    "bowing": 0.9,
+    "jitterSeed": 7,
+    "pressureVariance": 0.28
+   },
+   "type": {
+    "display": {
+     "family": "Playfair Display",
+     "weight": 700,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "body": {
+     "family": "Inter",
+     "weight": 500,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "mono": {
+     "family": "JetBrains Mono",
+     "weight": 500,
+     "letterSpacing": 0.0,
+     "sizeScale": 0.92
+    },
+    "captionStyle": {
+     "backing": "plate",
+     "activeRole": "accent",
+     "spokenOpacity": 1.0,
+     "upcomingOpacity": 0.5,
+     "maxLines": 2,
+     "fontSize": 36
+    }
+   },
+   "motion": {
+    "drawFraction": 0.68,
+    "dwellGap": 0.05,
+    "easing": "outSketch",
+    "penNib": true,
+    "cameraIntensity": 0.5,
+    "parallaxDepth": 0.3
+   },
+   "transitions": {
+    "default": {
+     "kind": "crossDissolve",
+     "durationMs": 220,
+     "direction": null
+    },
+    "allowed": [
+     "cut",
+     "crossDissolve",
+     "inkWipe",
+     "maskGrow",
+     "paperSlide"
+    ],
+    "byBeatPair": {}
+   },
+   "assets": {
+    "providers": [
+     "local"
+    ],
+    "allowed_licenses": [
+     "CC0",
+     "public-domain",
+     "CC-BY",
+     "CC-BY-SA",
+     "operator-owned"
+    ],
+    "allow_generated_photo": false,
+    "photo_treatment": "duotone",
+    "photo_frame": "drawn",
+    "illustration_style_prompt": "loose ink sketch, single weight line, off-white paper, no shading",
+    "max_photos_per_video": 4,
+    "max_photo_fraction": 0.4,
+    "showCredit": true
+   }
+  },
+  "roles": {
+   "neutral": {
+    "ink": "#23201C",
+    "fill": "#23201C29",
+    "label": "#23201C"
+   },
+   "subject": {
+    "ink": "#1F5673",
+    "fill": "#1F567329",
+    "label": "#1F5673"
+   },
+   "villain": {
+    "ink": "#9E2B25",
+    "fill": "#9E2B2529",
+    "label": "#9E2B25"
+   },
+   "hero": {
+    "ink": "#2E6B4F",
+    "fill": "#2E6B4F29",
+    "label": "#2E6B4F"
+   },
+   "emphasis": {
+    "ink": "#B5651D",
+    "fill": "#B5651D29",
+    "label": "#884C16"
+   },
+   "quantity": {
+    "ink": "#1F5673",
+    "fill": "#1F567329",
+    "label": "#1F5673"
+   },
+   "contrastA": {
+    "ink": "#1F5673",
+    "fill": "#1F567329",
+    "label": "#1F5673"
+   },
+   "contrastB": {
+    "ink": "#B5651D",
+    "fill": "#B5651D29",
+    "label": "#884C16"
+   },
+   "muted": {
+    "ink": "#8A8175",
+    "fill": "#8A817529",
+    "label": "#615A52"
+   },
+   "accent": {
+    "ink": "#B5651D",
+    "fill": "#B5651D29",
+    "label": "#884C16"
+   },
+   "surface": {
+    "ink": "#5E564B",
+    "fill": "#5E564B29",
+    "label": "#5E564B"
+   },
+   "warning": {
+    "ink": "#8A5A00",
+    "fill": "#8A5A0029",
+    "label": "#835600"
+   }
+  },
+  "warnings": []
+ },
+ "audio": "audio/siliguri-corridor.wav",
+ "audio_duration": 36.029,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.714,
+   "caption": "India is a country of one point four billion people.",
+   "headline": "1.4bn",
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_whole.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 3.714,
+   "end": 7.129,
+   "caption": "And at one point, it is twenty-one kilometres wide.",
+   "headline": "21 km",
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_neck.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.4
+  },
+  {
+   "start": 7.129,
+   "end": 10.246,
+   "caption": "East of that gap are eight Indian states.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_northeast.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 10.246,
+   "end": 12.829,
+   "caption": "Around forty-five million people.",
+   "headline": "45m",
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_northeast.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 12.829,
+   "end": 17.695,
+   "caption": "The gap exists because of where a line was drawn in 1947.",
+   "headline": "1947",
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_neck.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 17.695,
+   "end": 22.753,
+   "caption": "Partition gave East Bengal to Pakistan, and later it became Bangladesh.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_neck.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 22.753,
+   "end": 26.681,
+   "caption": "That left the northeast joined to the rest of India by a corridor.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_neck.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.4
+  },
+  {
+   "start": 26.681,
+   "end": 30.011,
+   "caption": "Every road and rail line to those states runs through it.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_neck.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.45
+  },
+  {
+   "start": 30.011,
+   "end": 32.807,
+   "caption": "So does the fuel, the freight, and the food.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_neck.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.45
+  },
+  {
+   "start": 32.807,
+   "end": 36.029,
+   "caption": "A border drawn in a hurry, still shaping a country today.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "india/india_whole.png",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  }
+ ],
+ "words": [
+  {
+   "word": "India",
+   "start": 0.0,
+   "end": 0.327
+  },
+  {
+   "word": "is",
+   "start": 0.327,
+   "end": 0.654
+  },
+  {
+   "word": "a",
+   "start": 0.654,
+   "end": 0.98
+  },
+  {
+   "word": "country",
+   "start": 0.98,
+   "end": 1.307
+  },
+  {
+   "word": "of",
+   "start": 1.307,
+   "end": 1.634
+  },
+  {
+   "word": "one",
+   "start": 1.634,
+   "end": 1.961
+  },
+  {
+   "word": "point",
+   "start": 1.961,
+   "end": 2.288
+  },
+  {
+   "word": "four",
+   "start": 2.288,
+   "end": 2.615
+  },
+  {
+   "word": "billion",
+   "start": 2.615,
+   "end": 2.941
+  },
+  {
+   "word": "people.",
+   "start": 2.941,
+   "end": 3.268
+  },
+  {
+   "word": "And",
+   "start": 3.714,
+   "end": 4.048
+  },
+  {
+   "word": "at",
+   "start": 4.048,
+   "end": 4.382
+  },
+  {
+   "word": "one",
+   "start": 4.382,
+   "end": 4.716
+  },
+  {
+   "word": "point,",
+   "start": 4.716,
+   "end": 5.05
+  },
+  {
+   "word": "it",
+   "start": 5.05,
+   "end": 5.384
+  },
+  {
+   "word": "is",
+   "start": 5.384,
+   "end": 5.718
+  },
+  {
+   "word": "twenty-one",
+   "start": 5.718,
+   "end": 6.052
+  },
+  {
+   "word": "kilometres",
+   "start": 6.052,
+   "end": 6.386
+  },
+  {
+   "word": "wide.",
+   "start": 6.386,
+   "end": 6.719
+  },
+  {
+   "word": "East",
+   "start": 7.129,
+   "end": 7.472
+  },
+  {
+   "word": "of",
+   "start": 7.472,
+   "end": 7.815
+  },
+  {
+   "word": "that",
+   "start": 7.815,
+   "end": 8.157
+  },
+  {
+   "word": "gap",
+   "start": 8.157,
+   "end": 8.5
+  },
+  {
+   "word": "are",
+   "start": 8.5,
+   "end": 8.843
+  },
+  {
+   "word": "eight",
+   "start": 8.843,
+   "end": 9.186
+  },
+  {
+   "word": "Indian",
+   "start": 9.186,
+   "end": 9.529
+  },
+  {
+   "word": "states.",
+   "start": 9.529,
+   "end": 9.872
+  },
+  {
+   "word": "Around",
+   "start": 10.246,
+   "end": 10.814
+  },
+  {
+   "word": "forty-five",
+   "start": 10.814,
+   "end": 11.383
+  },
+  {
+   "word": "million",
+   "start": 11.383,
+   "end": 11.951
+  },
+  {
+   "word": "people.",
+   "start": 11.951,
+   "end": 12.519
+  },
+  {
+   "word": "The",
+   "start": 12.829,
+   "end": 13.186
+  },
+  {
+   "word": "gap",
+   "start": 13.186,
+   "end": 13.543
+  },
+  {
+   "word": "exists",
+   "start": 13.543,
+   "end": 13.9
+  },
+  {
+   "word": "because",
+   "start": 13.9,
+   "end": 14.256
+  },
+  {
+   "word": "of",
+   "start": 14.256,
+   "end": 14.613
+  },
+  {
+   "word": "where",
+   "start": 14.613,
+   "end": 14.97
+  },
+  {
+   "word": "a",
+   "start": 14.97,
+   "end": 15.327
+  },
+  {
+   "word": "line",
+   "start": 15.327,
+   "end": 15.684
+  },
+  {
+   "word": "was",
+   "start": 15.684,
+   "end": 16.041
+  },
+  {
+   "word": "drawn",
+   "start": 16.041,
+   "end": 16.397
+  },
+  {
+   "word": "in",
+   "start": 16.397,
+   "end": 16.754
+  },
+  {
+   "word": "1947.",
+   "start": 16.754,
+   "end": 17.111
+  },
+  {
+   "word": "Partition",
+   "start": 17.695,
+   "end": 18.1
+  },
+  {
+   "word": "gave",
+   "start": 18.1,
+   "end": 18.504
+  },
+  {
+   "word": "East",
+   "start": 18.504,
+   "end": 18.909
+  },
+  {
+   "word": "Bengal",
+   "start": 18.909,
+   "end": 19.314
+  },
+  {
+   "word": "to",
+   "start": 19.314,
+   "end": 19.718
+  },
+  {
+   "word": "Pakistan,",
+   "start": 19.718,
+   "end": 20.123
+  },
+  {
+   "word": "and",
+   "start": 20.123,
+   "end": 20.527
+  },
+  {
+   "word": "later",
+   "start": 20.527,
+   "end": 20.932
+  },
+  {
+   "word": "it",
+   "start": 20.932,
+   "end": 21.337
+  },
+  {
+   "word": "became",
+   "start": 21.337,
+   "end": 21.741
+  },
+  {
+   "word": "Bangladesh.",
+   "start": 21.741,
+   "end": 22.146
+  },
+  {
+   "word": "That",
+   "start": 22.753,
+   "end": 23.019
+  },
+  {
+   "word": "left",
+   "start": 23.019,
+   "end": 23.285
+  },
+  {
+   "word": "the",
+   "start": 23.285,
+   "end": 23.551
+  },
+  {
+   "word": "northeast",
+   "start": 23.551,
+   "end": 23.816
+  },
+  {
+   "word": "joined",
+   "start": 23.816,
+   "end": 24.082
+  },
+  {
+   "word": "to",
+   "start": 24.082,
+   "end": 24.348
+  },
+  {
+   "word": "the",
+   "start": 24.348,
+   "end": 24.614
+  },
+  {
+   "word": "rest",
+   "start": 24.614,
+   "end": 24.88
+  },
+  {
+   "word": "of",
+   "start": 24.88,
+   "end": 25.146
+  },
+  {
+   "word": "India",
+   "start": 25.146,
+   "end": 25.412
+  },
+  {
+   "word": "by",
+   "start": 25.412,
+   "end": 25.677
+  },
+  {
+   "word": "a",
+   "start": 25.677,
+   "end": 25.943
+  },
+  {
+   "word": "corridor.",
+   "start": 25.943,
+   "end": 26.209
+  },
+  {
+   "word": "Every",
+   "start": 26.681,
+   "end": 26.947
+  },
+  {
+   "word": "road",
+   "start": 26.947,
+   "end": 27.214
+  },
+  {
+   "word": "and",
+   "start": 27.214,
+   "end": 27.48
+  },
+  {
+   "word": "rail",
+   "start": 27.48,
+   "end": 27.747
+  },
+  {
+   "word": "line",
+   "start": 27.747,
+   "end": 28.013
+  },
+  {
+   "word": "to",
+   "start": 28.013,
+   "end": 28.279
+  },
+  {
+   "word": "those",
+   "start": 28.279,
+   "end": 28.546
+  },
+  {
+   "word": "states",
+   "start": 28.546,
+   "end": 28.812
+  },
+  {
+   "word": "runs",
+   "start": 28.812,
+   "end": 29.079
+  },
+  {
+   "word": "through",
+   "start": 29.079,
+   "end": 29.345
+  },
+  {
+   "word": "it.",
+   "start": 29.345,
+   "end": 29.611
+  },
+  {
+   "word": "So",
+   "start": 30.011,
+   "end": 30.284
+  },
+  {
+   "word": "does",
+   "start": 30.284,
+   "end": 30.558
+  },
+  {
+   "word": "the",
+   "start": 30.558,
+   "end": 30.831
+  },
+  {
+   "word": "fuel,",
+   "start": 30.831,
+   "end": 31.105
+  },
+  {
+   "word": "the",
+   "start": 31.105,
+   "end": 31.378
+  },
+  {
+   "word": "freight,",
+   "start": 31.378,
+   "end": 31.652
+  },
+  {
+   "word": "and",
+   "start": 31.652,
+   "end": 31.925
+  },
+  {
+   "word": "the",
+   "start": 31.925,
+   "end": 32.199
+  },
+  {
+   "word": "food.",
+   "start": 32.199,
+   "end": 32.472
+  },
+  {
+   "word": "A",
+   "start": 32.807,
+   "end": 33.065
+  },
+  {
+   "word": "border",
+   "start": 33.065,
+   "end": 33.322
+  },
+  {
+   "word": "drawn",
+   "start": 33.322,
+   "end": 33.58
+  },
+  {
+   "word": "in",
+   "start": 33.58,
+   "end": 33.838
+  },
+  {
+   "word": "a",
+   "start": 33.838,
+   "end": 34.096
+  },
+  {
+   "word": "hurry,",
+   "start": 34.096,
+   "end": 34.353
+  },
+  {
+   "word": "still",
+   "start": 34.353,
+   "end": 34.611
+  },
+  {
+   "word": "shaping",
+   "start": 34.611,
+   "end": 34.869
+  },
+  {
+   "word": "a",
+   "start": 34.869,
+   "end": 35.126
+  },
+  {
+   "word": "country",
+   "start": 35.126,
+   "end": 35.384
+  },
+  {
+   "word": "today.",
+   "start": 35.384,
+   "end": 35.642
+  }
+ ]
+}

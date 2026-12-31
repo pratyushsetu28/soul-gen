@@ -1,0 +1,22 @@
+[project]
+name = "soul-gen"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "kokoro-onnx>=0.6.1",
+    "pillow>=12.3.0",
+    "pydantic>=2.13.5",
+    "pyshp>=3.1.6",
+    "pyworld-prebuilt>=0.3.5.post2",
+    "pyyaml>=6.0.3",
+    "soundfile>=0.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

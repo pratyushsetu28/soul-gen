@@ -1,0 +1,92 @@
+# A bright, playful skin for children's stories and rhymes.
+# Warm paper, saturated primaries, fat friendly strokes, lively camera.
+version: 1
+id: story-time
+
+identity:
+  series_name: "Story Time"
+  audience: "children 2-5, almost always watching with a caregiver"
+  voice_notes: >
+    Bright, happy, and expressive -- happy vocal affect drives attention in this
+    age group more than pitch alone does. Sentences of 3 to 7 words. Every
+    concept must be concrete and visible on screen: no abstract nouns, no
+    process verbs, no "not X but Y" contrasts. Ask the child questions and
+    then LEAVE A GAP for them to answer out loud.
+  domain_hint: "children's stories and nursery rhymes"
+  forbidden_moves:
+    - "never frighten: no peril without an immediate resolution"
+    - "no sarcasm or irony -- young children read it as meanness"
+    - "no moral lecture at the end; let the story carry it"
+    - "no abstract nouns (empty, kindness, patience) -- 2-5s learn abstract
+       nouns much later; keep every word pointable-at"
+    - "no 'not X, you are Y' constructions -- negation-contrast needs the child
+       to hold a rejected idea alongside an asserted one"
+    - "no impossible/reality-violating events: the evidence links these, not
+       fast cutting, to executive-function costs"
+  example_titles:
+    - "The Little Cloud Who Could Not Rain"
+    - "Mira and the Moon Kite"
+  tts_profile:
+    # Unblended, deliberately. Averaging two (510,1,256) style arrays pulls
+    # both toward the mean and measurably narrows pitch range -- which is what
+    # made the earlier narration sound flat. bf_lily alone measures the highest
+    # F0 (192Hz) AND the widest range (10.3st) of every candidate, and pitch
+    # range is the parentese feature that persists through the preschool years.
+    voice: bf_lily
+    speed: 0.95        # per-line `delivery` varies around this; see tts_kokoro
+    pause: 0.85        # a real gap after a question, so the child can answer
+
+skin:
+  ground:
+    base: "#FFF6E4"
+    texture: toothed
+    textureOpacity: 0.22
+    vignette: 0.06
+    grainSeed: 4242
+  palette:
+    fillAlpha: 0.22
+    roles:
+      neutral: "#3B2A20"
+      subject: "#1B6FB8"
+      villain: "#C0392B"
+      hero: "#0F7B8A"
+      emphasis: "#E67E00"
+      quantity: "#7D3C98"
+      contrastA: "#1B6FB8"
+      contrastB: "#E67E00"
+      muted: "#9A8B7A"
+      accent: "#D81B60"
+      surface: "#6B5545"
+      warning: "#B7791F"
+  ink:
+    color: "#3B2A20"
+    widthScale: 1.45      # fat, confident, child-friendly strokes
+    roughness: 1.5
+    bowing: 1.6
+    pressureVariance: 0.35
+  type:
+    display: { family: "Baloo 2", weight: 800, letterSpacing: 0, sizeScale: 1.1 }
+    body:    { family: "Quicksand", weight: 600, letterSpacing: 0, sizeScale: 1.15 }
+    mono:    { family: "Baloo 2", weight: 700, letterSpacing: 0, sizeScale: 1.0 }
+    captionStyle:
+      backing: plate
+      activeRole: accent
+      upcomingOpacity: 0.42
+      maxLines: 2
+      fontSize: 40        # bigger: young readers, and parents reading aloud
+  motion:
+    drawFraction: 0.62    # finish drawing sooner, hold longer on the picture
+    dwellGap: 0.05
+    easing: springLoose
+    cameraIntensity: 0.75
+    parallaxDepth: 0.6
+  transitions:
+    default: { kind: paperSlide, durationMs: 320 }
+    allowed: [cut, paperSlide, inkWipe, maskGrow, crossDissolve, pageTurn]
+    byBeatPair:
+      "villain->reframe": { kind: pageTurn, durationMs: 420 }
+  assets:
+    photo_treatment: full
+    photo_frame: polaroid
+    max_photos_per_video: 3
+    max_photo_fraction: 0.25

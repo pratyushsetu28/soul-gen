@@ -1,0 +1,1418 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "story_id": "little-cloud",
+ "title": "One Little Cloud",
+ "theme": {
+  "version": 1,
+  "id": "story-time",
+  "identity": {
+   "series_name": "Story Time",
+   "audience": "children 2-5, almost always watching with a caregiver",
+   "voice_notes": "Bright, happy, and expressive -- happy vocal affect drives attention in this age group more than pitch alone does. Sentences of 3 to 7 words. Every concept must be concrete and visible on screen: no abstract nouns, no process verbs, no \"not X but Y\" contrasts. Ask the child questions and then LEAVE A GAP for them to answer out loud.\n",
+   "domain_hint": "children's stories and nursery rhymes",
+   "forbidden_moves": [
+    "never frighten: no peril without an immediate resolution",
+    "no sarcasm or irony -- young children read it as meanness",
+    "no moral lecture at the end; let the story carry it",
+    "no abstract nouns (empty, kindness, patience) -- 2-5s learn abstract nouns much later; keep every word pointable-at",
+    "no 'not X, you are Y' constructions -- negation-contrast needs the child to hold a rejected idea alongside an asserted one",
+    "no impossible/reality-violating events: the evidence links these, not fast cutting, to executive-function costs"
+   ],
+   "example_titles": [
+    "The Little Cloud Who Could Not Rain",
+    "Mira and the Moon Kite"
+   ],
+   "tts_profile": {
+    "blend": null,
+    "voice": "bf_lily",
+    "speed": 0.95,
+    "pause": 0.85
+   }
+  },
+  "skin": {
+   "ground": {
+    "base": "#FFF6E4",
+    "texture": "toothed",
+    "textureOpacity": 0.22,
+    "vignette": 0.06,
+    "grainSeed": 4242
+   },
+   "palette": {
+    "fillAlpha": 0.22,
+    "cvdSafeBy": "hue",
+    "roles": {
+     "neutral": "#3B2A20",
+     "subject": "#1B6FB8",
+     "villain": "#C0392B",
+     "hero": "#0F7B8A",
+     "emphasis": "#E67E00",
+     "quantity": "#7D3C98",
+     "contrastA": "#1B6FB8",
+     "contrastB": "#E67E00",
+     "muted": "#9A8B7A",
+     "accent": "#D81B60",
+     "surface": "#6B5545",
+     "warning": "#B7791F"
+    }
+   },
+   "ink": {
+    "color": "#3B2A20",
+    "widthScale": 1.45,
+    "roughness": 1.5,
+    "bowing": 1.6,
+    "jitterSeed": 7,
+    "pressureVariance": 0.35
+   },
+   "type": {
+    "display": {
+     "family": "Baloo 2",
+     "weight": 800,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.1
+    },
+    "body": {
+     "family": "Quicksand",
+     "weight": 600,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.15
+    },
+    "mono": {
+     "family": "Baloo 2",
+     "weight": 700,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "captionStyle": {
+     "backing": "plate",
+     "activeRole": "accent",
+     "spokenOpacity": 1.0,
+     "upcomingOpacity": 0.42,
+     "maxLines": 2,
+     "fontSize": 40
+    }
+   },
+   "motion": {
+    "drawFraction": 0.62,
+    "dwellGap": 0.05,
+    "easing": "springLoose",
+    "penNib": true,
+    "cameraIntensity": 0.75,
+    "parallaxDepth": 0.6
+   },
+   "transitions": {
+    "default": {
+     "kind": "paperSlide",
+     "durationMs": 320,
+     "direction": null
+    },
+    "allowed": [
+     "cut",
+     "paperSlide",
+     "inkWipe",
+     "maskGrow",
+     "crossDissolve",
+     "pageTurn"
+    ],
+    "byBeatPair": {
+     "villain->reframe": {
+      "kind": "pageTurn",
+      "durationMs": 420,
+      "direction": null
+     }
+    }
+   },
+   "assets": {
+    "providers": [
+     "local"
+    ],
+    "allowed_licenses": [
+     "CC0",
+     "CC-BY",
+     "CC-BY-SA",
+     "public-domain",
+     "operator-owned"
+    ],
+    "allow_generated_photo": false,
+    "photo_treatment": "full",
+    "photo_frame": "polaroid",
+    "illustration_style_prompt": "loose ink sketch, single weight line, off-white paper, no shading",
+    "max_photos_per_video": 3,
+    "max_photo_fraction": 0.25,
+    "showCredit": true
+   }
+  },
+  "roles": {
+   "neutral": {
+    "ink": "#3B2A20",
+    "fill": "#3B2A2038",
+    "label": "#3B2A20"
+   },
+   "subject": {
+    "ink": "#1B6FB8",
+    "fill": "#1B6FB838",
+    "label": "#1A69AF"
+   },
+   "villain": {
+    "ink": "#C0392B",
+    "fill": "#C0392B38",
+    "label": "#B63629"
+   },
+   "hero": {
+    "ink": "#0F7B8A",
+    "fill": "#0F7B8A38",
+    "label": "#0E6F7C"
+   },
+   "emphasis": {
+    "ink": "#E67E00",
+    "fill": "#E67E0038",
+    "label": "#965200"
+   },
+   "quantity": {
+    "ink": "#7D3C98",
+    "fill": "#7D3C9838",
+    "label": "#7D3C98"
+   },
+   "contrastA": {
+    "ink": "#1B6FB8",
+    "fill": "#1B6FB838",
+    "label": "#1A69AF"
+   },
+   "contrastB": {
+    "ink": "#E67E00",
+    "fill": "#E67E0038",
+    "label": "#965200"
+   },
+   "muted": {
+    "ink": "#9A8B7A",
+    "fill": "#9A8B7A38",
+    "label": "#74685C"
+   },
+   "accent": {
+    "ink": "#D81B60",
+    "fill": "#D81B6038",
+    "label": "#C21856"
+   },
+   "surface": {
+    "ink": "#6B5545",
+    "fill": "#6B554538",
+    "label": "#6B5545"
+   },
+   "warning": {
+    "ink": "#B7791F",
+    "fill": "#B7791F38",
+    "label": "#895B17"
+   }
+  },
+  "warnings": []
+ },
+ "audio": "audio/little-cloud.wav",
+ "audio_duration": 44.1,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.621,
+   "caption": "Hello! I am Little Cloud.",
+   "headline": "Hello!",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.25
+  },
+  {
+   "start": 2.621,
+   "end": 5.753,
+   "caption": "Little Cloud has no rain.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.25
+  },
+  {
+   "start": 5.753,
+   "end": 9.501,
+   "caption": "Can you wave to Little Cloud?",
+   "headline": "Wave!",
+   "question": true,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.25
+  },
+  {
+   "start": 9.501,
+   "end": 12.698,
+   "caption": "Little Cloud goes... squeeze!",
+   "headline": "Squeeze!",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_squeeze.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "sparkle",
+     "x": 180.0,
+     "y": 690.0,
+     "w": 250.0,
+     "role": "emphasis",
+     "at": 0.35
+    },
+    {
+     "kind": "sparkle",
+     "x": 900.0,
+     "y": 690.0,
+     "w": 250.0,
+     "role": "emphasis",
+     "at": 0.55
+    }
+   ],
+   "cameraPush": 0.4
+  },
+  {
+   "start": 12.698,
+   "end": 15.041,
+   "caption": "One drop! Drip!",
+   "headline": "1",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/drop.png",
+     "depth": 0.5,
+     "x": 480.0,
+     "y": 1000.0,
+     "w": 120.0,
+     "h": 165.0,
+     "motion": "popIn",
+     "delay": 0.1
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 15.041,
+   "end": 18.363,
+   "caption": "Can you say drip?",
+   "headline": "Drip!",
+   "question": true,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/drop.png",
+     "depth": 0.5,
+     "x": 480.0,
+     "y": 1000.0,
+     "w": 120.0,
+     "h": 165.0,
+     "motion": "popIn",
+     "delay": 0.0
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 18.363,
+   "end": 21.559,
+   "caption": "Little Cloud goes... squeeze!",
+   "headline": "Squeeze!",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_squeeze.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "sparkle",
+     "x": 180.0,
+     "y": 690.0,
+     "w": 250.0,
+     "role": "emphasis",
+     "at": 0.35
+    },
+    {
+     "kind": "sparkle",
+     "x": 900.0,
+     "y": 690.0,
+     "w": 250.0,
+     "role": "emphasis",
+     "at": 0.55
+    }
+   ],
+   "cameraPush": 0.4
+  },
+  {
+   "start": 21.559,
+   "end": 24.159,
+   "caption": "Two drops! Drip, drop!",
+   "headline": "2",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/drop.png",
+     "depth": 0.5,
+     "x": 360.0,
+     "y": 1000.0,
+     "w": 120.0,
+     "h": 165.0,
+     "motion": "popIn",
+     "delay": 0.1
+    },
+    {
+     "src": "story/drop.png",
+     "depth": 0.5,
+     "x": 600.0,
+     "y": 1000.0,
+     "w": 120.0,
+     "h": 165.0,
+     "motion": "popIn",
+     "delay": 0.55
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 24.159,
+   "end": 27.864,
+   "caption": "Can you count them? One, two!",
+   "headline": "1   2",
+   "question": true,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/drop.png",
+     "depth": 0.5,
+     "x": 360.0,
+     "y": 1000.0,
+     "w": 120.0,
+     "h": 165.0,
+     "motion": "popIn",
+     "delay": 0.0
+    },
+    {
+     "src": "story/drop.png",
+     "depth": 0.5,
+     "x": 600.0,
+     "y": 1000.0,
+     "w": 120.0,
+     "h": 165.0,
+     "motion": "popIn",
+     "delay": 0.0
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 27.864,
+   "end": 31.292,
+   "caption": "Now a big one. Ready?",
+   "headline": "Ready?",
+   "question": true,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_squeeze.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.55
+  },
+  {
+   "start": 31.292,
+   "end": 34.254,
+   "caption": "Squeeze, squeeze, SQUEEZE!",
+   "headline": "SQUEEZE!",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_squeeze.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "sparkle",
+     "x": 150.0,
+     "y": 640.0,
+     "w": 300.0,
+     "role": "emphasis",
+     "at": 0.2
+    },
+    {
+     "kind": "sparkle",
+     "x": 930.0,
+     "y": 660.0,
+     "w": 300.0,
+     "role": "accent",
+     "at": 0.45
+    },
+    {
+     "kind": "sparkle",
+     "x": 540.0,
+     "y": 1120.0,
+     "w": 300.0,
+     "role": "emphasis",
+     "at": 0.7
+    }
+   ],
+   "cameraPush": 0.55
+  },
+  {
+   "start": 34.254,
+   "end": 36.725,
+   "caption": "Rain! Rain! Rain!",
+   "headline": "Rain!",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_grey.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/rain.png",
+     "depth": 0.3,
+     "x": 40.0,
+     "y": 820.0,
+     "w": 1000.0,
+     "h": 900.0,
+     "motion": "fall",
+     "delay": 0.0
+    }
+   ],
+   "ink": [
+    {
+     "kind": "sparkle",
+     "x": 250.0,
+     "y": 1260.0,
+     "w": 300.0,
+     "role": "hero",
+     "at": 0.7
+    }
+   ],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 36.725,
+   "end": 39.517,
+   "caption": "The flowers are drinking.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_grey.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/rain.png",
+     "depth": 0.3,
+     "x": 40.0,
+     "y": 820.0,
+     "w": 1000.0,
+     "h": 900.0,
+     "motion": "fall",
+     "delay": 0.0
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 39.517,
+   "end": 42.137,
+   "caption": "Little Cloud is happy.",
+   "headline": "Happy!",
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/rainbow.png",
+     "depth": 0.2,
+     "x": 0,
+     "y": 720.0,
+     "w": 1080.0,
+     "h": 620.0,
+     "motion": "riseIn",
+     "delay": 0.2
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 42.137,
+   "end": 44.1,
+   "caption": "Bye bye, Little Cloud!",
+   "headline": "Bye bye!",
+   "question": true,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.4,
+     "x": 240.0,
+     "y": 470.0,
+     "w": 620.0,
+     "h": 460.0,
+     "motion": "bob"
+    },
+    {
+     "src": "story/rainbow.png",
+     "depth": 0.2,
+     "x": 0,
+     "y": 720.0,
+     "w": 1080.0,
+     "h": 620.0,
+     "motion": "riseIn",
+     "delay": 0.0
+    }
+   ],
+   "ink": [
+    {
+     "kind": "heart",
+     "x": 540.0,
+     "y": 1380.0,
+     "w": 240.0,
+     "role": "accent",
+     "at": 0.8
+    }
+   ],
+   "cameraPush": 0.3
+  }
+ ],
+ "words": [
+  {
+   "word": "Hello!",
+   "start": 0.0,
+   "end": 0.461
+  },
+  {
+   "word": "I",
+   "start": 0.461,
+   "end": 0.922
+  },
+  {
+   "word": "am",
+   "start": 0.922,
+   "end": 1.384
+  },
+  {
+   "word": "Little",
+   "start": 1.384,
+   "end": 1.845
+  },
+  {
+   "word": "Cloud.",
+   "start": 1.845,
+   "end": 2.306
+  },
+  {
+   "word": "Little",
+   "start": 2.621,
+   "end": 3.172
+  },
+  {
+   "word": "Cloud",
+   "start": 3.172,
+   "end": 3.724
+  },
+  {
+   "word": "has",
+   "start": 3.724,
+   "end": 4.275
+  },
+  {
+   "word": "no",
+   "start": 4.275,
+   "end": 4.826
+  },
+  {
+   "word": "rain.",
+   "start": 4.826,
+   "end": 5.378
+  },
+  {
+   "word": "Can",
+   "start": 5.753,
+   "end": 6.14
+  },
+  {
+   "word": "you",
+   "start": 6.14,
+   "end": 6.528
+  },
+  {
+   "word": "wave",
+   "start": 6.528,
+   "end": 6.915
+  },
+  {
+   "word": "to",
+   "start": 6.915,
+   "end": 7.302
+  },
+  {
+   "word": "Little",
+   "start": 7.302,
+   "end": 7.689
+  },
+  {
+   "word": "Cloud?",
+   "start": 7.689,
+   "end": 8.077
+  },
+  {
+   "word": "Little",
+   "start": 9.501,
+   "end": 10.204
+  },
+  {
+   "word": "Cloud",
+   "start": 10.204,
+   "end": 10.908
+  },
+  {
+   "word": "goes...",
+   "start": 10.908,
+   "end": 11.611
+  },
+  {
+   "word": "squeeze!",
+   "start": 11.611,
+   "end": 12.314
+  },
+  {
+   "word": "One",
+   "start": 12.698,
+   "end": 13.385
+  },
+  {
+   "word": "drop!",
+   "start": 13.385,
+   "end": 14.073
+  },
+  {
+   "word": "Drip!",
+   "start": 14.073,
+   "end": 14.76
+  },
+  {
+   "word": "Can",
+   "start": 15.041,
+   "end": 15.556
+  },
+  {
+   "word": "you",
+   "start": 15.556,
+   "end": 16.071
+  },
+  {
+   "word": "say",
+   "start": 16.071,
+   "end": 16.585
+  },
+  {
+   "word": "drip?",
+   "start": 16.585,
+   "end": 17.1
+  },
+  {
+   "word": "Little",
+   "start": 18.363,
+   "end": 19.066
+  },
+  {
+   "word": "Cloud",
+   "start": 19.066,
+   "end": 19.77
+  },
+  {
+   "word": "goes...",
+   "start": 19.77,
+   "end": 20.473
+  },
+  {
+   "word": "squeeze!",
+   "start": 20.473,
+   "end": 21.176
+  },
+  {
+   "word": "Two",
+   "start": 21.559,
+   "end": 22.131
+  },
+  {
+   "word": "drops!",
+   "start": 22.131,
+   "end": 22.703
+  },
+  {
+   "word": "Drip,",
+   "start": 22.703,
+   "end": 23.275
+  },
+  {
+   "word": "drop!",
+   "start": 23.275,
+   "end": 23.846
+  },
+  {
+   "word": "Can",
+   "start": 24.159,
+   "end": 24.542
+  },
+  {
+   "word": "you",
+   "start": 24.542,
+   "end": 24.925
+  },
+  {
+   "word": "count",
+   "start": 24.925,
+   "end": 25.308
+  },
+  {
+   "word": "them?",
+   "start": 25.308,
+   "end": 25.691
+  },
+  {
+   "word": "One,",
+   "start": 25.691,
+   "end": 26.073
+  },
+  {
+   "word": "two!",
+   "start": 26.073,
+   "end": 26.456
+  },
+  {
+   "word": "Now",
+   "start": 27.864,
+   "end": 28.289
+  },
+  {
+   "word": "a",
+   "start": 28.289,
+   "end": 28.714
+  },
+  {
+   "word": "big",
+   "start": 28.714,
+   "end": 29.139
+  },
+  {
+   "word": "one.",
+   "start": 29.139,
+   "end": 29.564
+  },
+  {
+   "word": "Ready?",
+   "start": 29.564,
+   "end": 29.989
+  },
+  {
+   "word": "Squeeze,",
+   "start": 31.292,
+   "end": 32.161
+  },
+  {
+   "word": "squeeze,",
+   "start": 32.161,
+   "end": 33.03
+  },
+  {
+   "word": "SQUEEZE!",
+   "start": 33.03,
+   "end": 33.899
+  },
+  {
+   "word": "Rain!",
+   "start": 34.254,
+   "end": 34.979
+  },
+  {
+   "word": "Rain!",
+   "start": 34.979,
+   "end": 35.704
+  },
+  {
+   "word": "Rain!",
+   "start": 35.704,
+   "end": 36.429
+  },
+  {
+   "word": "The",
+   "start": 36.725,
+   "end": 37.339
+  },
+  {
+   "word": "flowers",
+   "start": 37.339,
+   "end": 37.953
+  },
+  {
+   "word": "are",
+   "start": 37.953,
+   "end": 38.567
+  },
+  {
+   "word": "drinking.",
+   "start": 38.567,
+   "end": 39.181
+  },
+  {
+   "word": "Little",
+   "start": 39.517,
+   "end": 40.094
+  },
+  {
+   "word": "Cloud",
+   "start": 40.094,
+   "end": 40.67
+  },
+  {
+   "word": "is",
+   "start": 40.67,
+   "end": 41.247
+  },
+  {
+   "word": "happy.",
+   "start": 41.247,
+   "end": 41.823
+  },
+  {
+   "word": "Bye",
+   "start": 42.137,
+   "end": 42.441
+  },
+  {
+   "word": "bye,",
+   "start": 42.441,
+   "end": 42.745
+  },
+  {
+   "word": "Little",
+   "start": 42.745,
+   "end": 43.05
+  },
+  {
+   "word": "Cloud!",
+   "start": 43.05,
+   "end": 43.354
+  }
+ ]
+}

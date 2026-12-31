@@ -1,0 +1,29 @@
+# The v1 monochrome look, preserved as a theme.
+# This is the regression baseline: all roles resolve to the same ink,
+# so monochrome is the *identity case* of the color system, not a special path.
+version: 1
+id: ink-and-paper
+
+identity:
+  series_name: "Ink & Paper"
+  domain_hint: "AI/ML systems"
+
+skin:
+  palette:
+    roles:
+      neutral: "#1B1B1B"
+      subject: "#1B1B1B"
+      villain: "#1B1B1B"
+      hero: "#1B1B1B"
+      emphasis: "#1B1B1B"
+      quantity: "#1B1B1B"
+      contrastA: "#1B1B1B"
+      contrastB: "#1B1B1B"
+      muted: "#8A8580"
+      accent: "#1B1B1B"
+      surface: "#1B1B1B"
+      warning: "#1B1B1B"
+  motion:
+    cameraIntensity: 0.0
+  assets:
+    photo_treatment: mono

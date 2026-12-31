@@ -1,0 +1,48 @@
+# A dark, high-energy skin for AI/systems explainers.
+version: 1
+id: neon-lab
+
+identity:
+  series_name: "Neon Lab"
+  audience: "curious adults who like being let in on the trick"
+  voice_notes: "Crisp and a little wry. Short sentences. Land the point, then move."
+  domain_hint: "AI/ML systems"
+  example_titles:
+    - "The trick that made models remember"
+    - "Why your model forgets halfway through"
+
+skin:
+  ground:
+    base: "#12131A"
+    texture: dark_slate
+    textureOpacity: 0.28
+    vignette: 0.30
+  palette:
+    fillAlpha: 0.18
+    roles:
+      neutral: "#E8E6E1"
+      subject: "#7FD1FF"
+      villain: "#FF6B6B"
+      hero: "#6BE79A"
+      emphasis: "#FFC857"
+      quantity: "#7FD1FF"
+      contrastA: "#7FD1FF"
+      contrastB: "#FFB86B"
+      muted: "#9EA3AD"
+      accent: "#FFC857"
+      surface: "#9AA0A8"
+      warning: "#FFA05C"
+  ink:
+    color: "#E8E6E1"
+    roughness: 0.9
+    pressureVariance: 0.18
+  motion:
+    cameraIntensity: 0.85
+    easing: snap
+  transitions:
+    default: { kind: inkWipe, durationMs: 260 }
+    byBeatPair:
+      "villain->reframe": { kind: flashCut, durationMs: 90 }
+  assets:
+    photo_treatment: duotone
+    photo_frame: torn

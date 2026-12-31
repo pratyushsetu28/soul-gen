@@ -1,0 +1,103 @@
+# Base theme — every theme merges over this.
+# A concrete theme file should be a small diff, typically under 40 lines.
+version: 1
+id: _base
+
+identity:
+  series_name: "soul-gen"
+  audience: "curious non-technical adults"
+  voice_notes: "Warm, direct, never breathless. Explain like a friend who happens to know."
+  domain_hint: "general science and technology"
+  forbidden_moves:
+    - "no clickbait numerals"
+    - "never say 'game-changing' or 'revolutionary'"
+  example_titles: []
+  tts_profile:
+    blend:
+      - { voice: af_heart, weight: 0.6 }
+      - { voice: af_bella, weight: 0.4 }
+    speed: 0.90
+    pause: 0.5
+
+skin:
+  ground:
+    base: "#FAF7F0"
+    texture: paper
+    textureOpacity: 0.35
+    vignette: 0.12
+    grainSeed: 20260712
+
+  # role -> hex. Only `ink` is authored; `fill` is derived at fillAlpha,
+  # `label` is the contrast-guaranteed variant computed at resolve time.
+  palette:
+    fillAlpha: 0.12
+    cvdSafeBy: hue
+    roles:
+      neutral: "#1B1B1B"
+      subject: "#1B1B1B"
+      villain: "#B3261E"
+      hero: "#1B6B3A"
+      emphasis: "#C25E00"
+      quantity: "#1F4B8E"
+      contrastA: "#1F4B8E"
+      contrastB: "#7A3E9D"
+      muted: "#8A8580"
+      accent: "#C25E00"
+      surface: "#5C5852"
+      warning: "#8A5A00"
+
+  ink:
+    color: "#1B1B1B"
+    widthScale: 1.0
+    roughness: 1.2
+    bowing: 1.0
+    jitterSeed: 7
+    pressureVariance: 0.25
+
+  type:
+    display:
+      family: "Caveat"
+      weight: 700
+      letterSpacing: 0
+      sizeScale: 1.0
+    body:
+      family: "Kalam"
+      weight: 400
+      letterSpacing: 0
+      sizeScale: 1.0
+    mono:
+      family: "JetBrains Mono"
+      weight: 500
+      letterSpacing: 0
+      sizeScale: 0.9
+    captionStyle:
+      backing: plate          # plate | marker | none
+      activeRole: accent
+      spokenOpacity: 1.0
+      upcomingOpacity: 0.55
+      maxLines: 2
+      fontSize: 34
+
+  motion:
+    drawFraction: 0.72        # replaces the hardcoded 0.72 in timeline.ts
+    dwellGap: 0.06            # replaces the hardcoded 0.06
+    easing: outSketch         # linear | outSketch | springLoose | snap
+    penNib: true
+    cameraIntensity: 0.6      # 0 disables all camera motion (accessibility)
+    parallaxDepth: 0.4
+
+  transitions:
+    default: { kind: cut, durationMs: 0 }
+    allowed: [cut, inkWipe, paperSlide, maskGrow, crossDissolve, pageTurn, flashCut]
+    byBeatPair: {}
+
+  assets:
+    providers: [local]
+    allowed_licenses: [CC0, CC-BY, CC-BY-SA, public-domain, operator-owned]
+    allow_generated_photo: false
+    photo_treatment: duotone
+    photo_frame: drawn
+    illustration_style_prompt: "loose ink sketch, single weight line, off-white paper, no shading"
+    max_photos_per_video: 6
+    max_photo_fraction: 0.35
+    showCredit: true

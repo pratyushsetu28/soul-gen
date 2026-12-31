@@ -1,0 +1,182 @@
+# One Little Cloud -- a counting tale for ages 2-5.
+#
+# A story is data. The pipeline reads this file plus a theme and produces a
+# finished video; nothing here is code, and no code knows about clouds.
+#
+# Structure follows the evidence for this age group:
+#   * a fixed carrier frame with ONE varying slot (the drop count), because
+#     same-story repetition is what produces retention -- not exposure count
+#   * three beats, not seven: something happens -> someone acts -> a consequence
+#   * 3-7 word lines, every noun visible on screen
+#   * questions with a real silence after them, to recruit the caregiver
+
+id: little-cloud
+title: One Little Cloud
+theme: story-time
+age_range: [2, 5]
+
+# The cast. Each character is a set of poses; a stable cast across every scene
+# is what makes a story followable at this age.
+cast:
+  cloud:
+    poses:
+      calm:    story/cloud_calm.png
+      squeeze: story/cloud_squeeze.png
+      happy:   story/cloud_happy.png
+      sad:     story/cloud_sad.png
+    # centred and face-on: direct-to-camera gaze is the cheapest ostensive cue,
+    # and matched gaze is what lets a toddler learn from video nearly as well
+    # as from life
+    place: { x: 240, y: 470, w: 620, h: 460, depth: 0.4, motion: bob }
+  drop:
+    poses:
+      plain: story/drop.png
+    place: { w: 120, h: 165, depth: 0.5, motion: popIn }
+
+# Named backdrops, each a set of parallax bands.
+settings:
+  dry:   { sky: story/sky_day.png,  far: story/hills_far_dry.png,   near: story/hills_near_dry.png }
+  green: { sky: story/sky_day.png,  far: story/hills_far_green.png, near: story/hills_near_green.png }
+  wet:   { sky: story/sky_grey.png, far: story/hills_far_green.png, near: story/hills_near_green.png }
+
+# The script. One entry per spoken line.
+#   say       -- the narration (3-7 words)
+#   show      -- optional on-screen word; pre-readers mostly ignore text, so it
+#                is a bonus for the co-viewing adult, never load-bearing
+#   ask       -- true means leave a long gap for the child to answer aloud
+#   set       -- which backdrop
+#   cloud     -- which pose
+#   props     -- extra sprites for this line
+#   ink       -- hand-drawn accents
+#   push      -- how much the camera creeps in (0-1)
+script:
+  # --- BEAT 1: something happens -- the cloud has no rain ---------------
+  - say: "Hello! I am Little Cloud."
+    delivery: excited
+    show: "Hello!"
+    set: dry
+    cloud: calm
+    push: 0.25
+  - say: "Little Cloud has no rain."
+    delivery: gentle
+    set: dry
+    cloud: calm
+    push: 0.25
+  - say: "Can you wave to Little Cloud?"
+    delivery: bright
+    show: "Wave!"
+    ask: true
+    set: dry
+    cloud: calm
+    push: 0.25
+
+  # --- the refrain, first time: one drop --------------------------------
+  - say: "Little Cloud goes... squeeze!"
+    delivery: slow
+    show: "Squeeze!"
+    set: dry
+    cloud: squeeze
+    push: 0.4
+    ink:
+      - { kind: sparkle, x: 180, y: 690, w: 250, role: emphasis, at: 0.35 }
+      - { kind: sparkle, x: 900, y: 690, w: 250, role: emphasis, at: 0.55 }
+  - say: "One drop! Drip!"
+    delivery: excited
+    show: "1"
+    set: dry
+    cloud: calm
+    push: 0.3
+    props: [{ char: drop, pose: plain, x: 480, y: 1000, delay: 0.1 }]
+  - say: "Can you say drip?"
+    delivery: bright
+    show: "Drip!"
+    ask: true
+    set: dry
+    cloud: calm
+    push: 0.3
+    props: [{ char: drop, pose: plain, x: 480, y: 1000, delay: 0.0 }]
+
+  # --- the refrain, second time: two drops ------------------------------
+  - say: "Little Cloud goes... squeeze!"
+    delivery: slow
+    show: "Squeeze!"
+    set: dry
+    cloud: squeeze
+    push: 0.4
+    ink:
+      - { kind: sparkle, x: 180, y: 690, w: 250, role: emphasis, at: 0.35 }
+      - { kind: sparkle, x: 900, y: 690, w: 250, role: emphasis, at: 0.55 }
+  - say: "Two drops! Drip, drop!"
+    delivery: excited
+    show: "2"
+    set: dry
+    cloud: calm
+    push: 0.3
+    props:
+      - { char: drop, pose: plain, x: 360, y: 1000, delay: 0.1 }
+      - { char: drop, pose: plain, x: 600, y: 1000, delay: 0.55 }
+  - say: "Can you count them? One, two!"
+    delivery: bright
+    show: "1   2"
+    ask: true
+    set: dry
+    cloud: calm
+    push: 0.3
+    props:
+      - { char: drop, pose: plain, x: 360, y: 1000, delay: 0.0 }
+      - { char: drop, pose: plain, x: 600, y: 1000, delay: 0.0 }
+
+  # --- BEAT 2: someone acts -- the big squeeze --------------------------
+  - say: "Now a big one. Ready?"
+    delivery: bright
+    show: "Ready?"
+    ask: true
+    set: dry
+    cloud: squeeze
+    push: 0.55
+  - say: "Squeeze, squeeze, SQUEEZE!"
+    delivery: slow
+    show: "SQUEEZE!"
+    set: dry
+    cloud: squeeze
+    push: 0.55
+    ink:
+      - { kind: sparkle, x: 150, y: 640, w: 300, role: emphasis, at: 0.2 }
+      - { kind: sparkle, x: 930, y: 660, w: 300, role: accent, at: 0.45 }
+      - { kind: sparkle, x: 540, y: 1120, w: 300, role: emphasis, at: 0.7 }
+
+  # --- BEAT 3: the consequence -- rain, flowers, a happy cloud ----------
+  - say: "Rain! Rain! Rain!"
+    delivery: excited
+    show: "Rain!"
+    set: wet
+    cloud: happy
+    push: 0.35
+    props: [{ layer: story/rain.png, x: 40, y: 820, w: 1000, h: 900,
+              depth: 0.3, motion: fall }]
+    ink: [{ kind: sparkle, x: 250, y: 1260, w: 300, role: hero, at: 0.7 }]
+  - say: "The flowers are drinking."
+    delivery: bright
+    set: wet
+    cloud: happy
+    push: 0.35
+    props: [{ layer: story/rain.png, x: 40, y: 820, w: 1000, h: 900,
+              depth: 0.3, motion: fall }]
+  - say: "Little Cloud is happy."
+    delivery: bright
+    show: "Happy!"
+    set: green
+    cloud: happy
+    push: 0.3
+    props: [{ layer: story/rainbow.png, x: 0, y: 720, w: 1080, h: 620,
+              depth: 0.2, motion: riseIn, delay: 0.2 }]
+  - say: "Bye bye, Little Cloud!"
+    delivery: gentle
+    show: "Bye bye!"
+    ask: true
+    set: green
+    cloud: happy
+    push: 0.3
+    props: [{ layer: story/rainbow.png, x: 0, y: 720, w: 1080, h: 620,
+              depth: 0.2, motion: riseIn, delay: 0.0 }]
+    ink: [{ kind: heart, x: 540, y: 1380, w: 240, role: accent, at: 0.8 }]

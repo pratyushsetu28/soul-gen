@@ -1,0 +1,748 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "story_id": "why-it-rains",
+ "title": "Why It Actually Rains",
+ "theme": {
+  "version": 1,
+  "id": "ink-and-paper",
+  "identity": {
+   "series_name": "Ink & Paper",
+   "audience": "curious non-technical adults",
+   "voice_notes": "Warm, direct, never breathless. Explain like a friend who happens to know.",
+   "domain_hint": "AI/ML systems",
+   "forbidden_moves": [
+    "no clickbait numerals",
+    "never say 'game-changing' or 'revolutionary'"
+   ],
+   "example_titles": [],
+   "tts_profile": {
+    "blend": [
+     {
+      "voice": "af_heart",
+      "weight": 0.6
+     },
+     {
+      "voice": "af_bella",
+      "weight": 0.4
+     }
+    ],
+    "voice": null,
+    "speed": 0.9,
+    "pause": 0.5
+   }
+  },
+  "skin": {
+   "ground": {
+    "base": "#FAF7F0",
+    "texture": "paper",
+    "textureOpacity": 0.35,
+    "vignette": 0.12,
+    "grainSeed": 20260712
+   },
+   "palette": {
+    "fillAlpha": 0.12,
+    "cvdSafeBy": "hue",
+    "roles": {
+     "neutral": "#1B1B1B",
+     "subject": "#1B1B1B",
+     "villain": "#1B1B1B",
+     "hero": "#1B1B1B",
+     "emphasis": "#1B1B1B",
+     "quantity": "#1B1B1B",
+     "contrastA": "#1B1B1B",
+     "contrastB": "#1B1B1B",
+     "muted": "#8A8580",
+     "accent": "#1B1B1B",
+     "surface": "#1B1B1B",
+     "warning": "#1B1B1B"
+    }
+   },
+   "ink": {
+    "color": "#1B1B1B",
+    "widthScale": 1.0,
+    "roughness": 1.2,
+    "bowing": 1.0,
+    "jitterSeed": 7,
+    "pressureVariance": 0.25
+   },
+   "type": {
+    "display": {
+     "family": "Caveat",
+     "weight": 700,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "body": {
+     "family": "Kalam",
+     "weight": 400,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "mono": {
+     "family": "JetBrains Mono",
+     "weight": 500,
+     "letterSpacing": 0.0,
+     "sizeScale": 0.9
+    },
+    "captionStyle": {
+     "backing": "plate",
+     "activeRole": "accent",
+     "spokenOpacity": 1.0,
+     "upcomingOpacity": 0.55,
+     "maxLines": 2,
+     "fontSize": 34
+    }
+   },
+   "motion": {
+    "drawFraction": 0.72,
+    "dwellGap": 0.06,
+    "easing": "outSketch",
+    "penNib": true,
+    "cameraIntensity": 0.0,
+    "parallaxDepth": 0.4
+   },
+   "transitions": {
+    "default": {
+     "kind": "cut",
+     "durationMs": 0,
+     "direction": null
+    },
+    "allowed": [
+     "cut",
+     "inkWipe",
+     "paperSlide",
+     "maskGrow",
+     "crossDissolve",
+     "pageTurn",
+     "flashCut"
+    ],
+    "byBeatPair": {}
+   },
+   "assets": {
+    "providers": [
+     "local"
+    ],
+    "allowed_licenses": [
+     "CC0",
+     "CC-BY",
+     "CC-BY-SA",
+     "public-domain",
+     "operator-owned"
+    ],
+    "allow_generated_photo": false,
+    "photo_treatment": "mono",
+    "photo_frame": "drawn",
+    "illustration_style_prompt": "loose ink sketch, single weight line, off-white paper, no shading",
+    "max_photos_per_video": 6,
+    "max_photo_fraction": 0.35,
+    "showCredit": true
+   }
+  },
+  "roles": {
+   "neutral": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "subject": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "villain": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "hero": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "emphasis": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "quantity": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "contrastA": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "contrastB": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "muted": {
+    "ink": "#8A8580",
+    "fill": "#8A85801F",
+    "label": "#6E6A66"
+   },
+   "accent": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "surface": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   },
+   "warning": {
+    "ink": "#1B1B1B",
+    "fill": "#1B1B1B1F",
+    "label": "#1B1B1B"
+   }
+  },
+  "warnings": []
+ },
+ "audio": "audio/why-it-rains.wav",
+ "audio_duration": 21.008,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.615,
+   "caption": "A cloud is not a bag of water waiting to be emptied.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 280.0,
+     "y": 520.0,
+     "w": 540.0,
+     "h": 400.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.2
+  },
+  {
+   "start": 3.615,
+   "end": 7.357,
+   "caption": "It is a suspension of droplets far too small to fall.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_calm.png",
+     "depth": 0.4,
+     "x": 280.0,
+     "y": 520.0,
+     "w": 540.0,
+     "h": 400.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.2
+  },
+  {
+   "start": 7.357,
+   "end": 11.271,
+   "caption": "Rain needs those droplets to find each other and merge.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_day.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_dry.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_dry.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_squeeze.png",
+     "depth": 0.4,
+     "x": 280.0,
+     "y": 520.0,
+     "w": 540.0,
+     "h": 400.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [
+    {
+     "kind": "circle",
+     "x": 540.0,
+     "y": 720.0,
+     "w": 420.0,
+     "h": 320.0,
+     "role": "emphasis",
+     "at": 1.4
+    }
+   ],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 11.271,
+   "end": 16.272,
+   "caption": "Once a droplet grows past about a millimetre, gravity finally wins.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_grey.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.4,
+     "x": 280.0,
+     "y": 520.0,
+     "w": 540.0,
+     "h": 400.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.25
+  },
+  {
+   "start": 16.272,
+   "end": 21.008,
+   "caption": "That is the whole trick: rain is a coalescence problem, not a storage one.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "src": "story/sky_grey.png",
+     "depth": 0.05,
+     "x": -80,
+     "y": -80,
+     "w": 1240,
+     "h": 1300,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_far_green.png",
+     "depth": 0.25,
+     "x": -80,
+     "y": 200,
+     "w": 1240,
+     "h": 1700,
+     "motion": "none"
+    },
+    {
+     "src": "story/hills_near_green.png",
+     "depth": 0.6,
+     "x": -80,
+     "y": 120,
+     "w": 1240,
+     "h": 1900,
+     "motion": "none"
+    },
+    {
+     "src": "story/cloud_happy.png",
+     "depth": 0.4,
+     "x": 280.0,
+     "y": 520.0,
+     "w": 540.0,
+     "h": 400.0,
+     "motion": "bob"
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.25
+  }
+ ],
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.265
+  },
+  {
+   "word": "cloud",
+   "start": 0.265,
+   "end": 0.53
+  },
+  {
+   "word": "is",
+   "start": 0.53,
+   "end": 0.795
+  },
+  {
+   "word": "not",
+   "start": 0.795,
+   "end": 1.06
+  },
+  {
+   "word": "a",
+   "start": 1.06,
+   "end": 1.325
+  },
+  {
+   "word": "bag",
+   "start": 1.325,
+   "end": 1.59
+  },
+  {
+   "word": "of",
+   "start": 1.59,
+   "end": 1.856
+  },
+  {
+   "word": "water",
+   "start": 1.856,
+   "end": 2.121
+  },
+  {
+   "word": "waiting",
+   "start": 2.121,
+   "end": 2.386
+  },
+  {
+   "word": "to",
+   "start": 2.386,
+   "end": 2.651
+  },
+  {
+   "word": "be",
+   "start": 2.651,
+   "end": 2.916
+  },
+  {
+   "word": "emptied.",
+   "start": 2.916,
+   "end": 3.181
+  },
+  {
+   "word": "It",
+   "start": 3.615,
+   "end": 3.914
+  },
+  {
+   "word": "is",
+   "start": 3.914,
+   "end": 4.214
+  },
+  {
+   "word": "a",
+   "start": 4.214,
+   "end": 4.513
+  },
+  {
+   "word": "suspension",
+   "start": 4.513,
+   "end": 4.813
+  },
+  {
+   "word": "of",
+   "start": 4.813,
+   "end": 5.112
+  },
+  {
+   "word": "droplets",
+   "start": 5.112,
+   "end": 5.411
+  },
+  {
+   "word": "far",
+   "start": 5.411,
+   "end": 5.711
+  },
+  {
+   "word": "too",
+   "start": 5.711,
+   "end": 6.01
+  },
+  {
+   "word": "small",
+   "start": 6.01,
+   "end": 6.31
+  },
+  {
+   "word": "to",
+   "start": 6.31,
+   "end": 6.609
+  },
+  {
+   "word": "fall.",
+   "start": 6.609,
+   "end": 6.909
+  },
+  {
+   "word": "Rain",
+   "start": 7.357,
+   "end": 7.701
+  },
+  {
+   "word": "needs",
+   "start": 7.701,
+   "end": 8.046
+  },
+  {
+   "word": "those",
+   "start": 8.046,
+   "end": 8.39
+  },
+  {
+   "word": "droplets",
+   "start": 8.39,
+   "end": 8.734
+  },
+  {
+   "word": "to",
+   "start": 8.734,
+   "end": 9.079
+  },
+  {
+   "word": "find",
+   "start": 9.079,
+   "end": 9.423
+  },
+  {
+   "word": "each",
+   "start": 9.423,
+   "end": 9.768
+  },
+  {
+   "word": "other",
+   "start": 9.768,
+   "end": 10.112
+  },
+  {
+   "word": "and",
+   "start": 10.112,
+   "end": 10.456
+  },
+  {
+   "word": "merge.",
+   "start": 10.456,
+   "end": 10.801
+  },
+  {
+   "word": "Once",
+   "start": 11.271,
+   "end": 11.671
+  },
+  {
+   "word": "a",
+   "start": 11.671,
+   "end": 12.071
+  },
+  {
+   "word": "droplet",
+   "start": 12.071,
+   "end": 12.471
+  },
+  {
+   "word": "grows",
+   "start": 12.471,
+   "end": 12.871
+  },
+  {
+   "word": "past",
+   "start": 12.871,
+   "end": 13.272
+  },
+  {
+   "word": "about",
+   "start": 13.272,
+   "end": 13.672
+  },
+  {
+   "word": "a",
+   "start": 13.672,
+   "end": 14.072
+  },
+  {
+   "word": "millimetre,",
+   "start": 14.072,
+   "end": 14.472
+  },
+  {
+   "word": "gravity",
+   "start": 14.472,
+   "end": 14.872
+  },
+  {
+   "word": "finally",
+   "start": 14.872,
+   "end": 15.272
+  },
+  {
+   "word": "wins.",
+   "start": 15.272,
+   "end": 15.672
+  },
+  {
+   "word": "That",
+   "start": 16.272,
+   "end": 16.57
+  },
+  {
+   "word": "is",
+   "start": 16.57,
+   "end": 16.867
+  },
+  {
+   "word": "the",
+   "start": 16.867,
+   "end": 17.165
+  },
+  {
+   "word": "whole",
+   "start": 17.165,
+   "end": 17.463
+  },
+  {
+   "word": "trick:",
+   "start": 17.463,
+   "end": 17.76
+  },
+  {
+   "word": "rain",
+   "start": 17.76,
+   "end": 18.058
+  },
+  {
+   "word": "is",
+   "start": 18.058,
+   "end": 18.356
+  },
+  {
+   "word": "a",
+   "start": 18.356,
+   "end": 18.654
+  },
+  {
+   "word": "coalescence",
+   "start": 18.654,
+   "end": 18.951
+  },
+  {
+   "word": "problem,",
+   "start": 18.951,
+   "end": 19.249
+  },
+  {
+   "word": "not",
+   "start": 19.249,
+   "end": 19.547
+  },
+  {
+   "word": "a",
+   "start": 19.547,
+   "end": 19.844
+  },
+  {
+   "word": "storage",
+   "start": 19.844,
+   "end": 20.142
+  },
+  {
+   "word": "one.",
+   "start": 20.142,
+   "end": 20.44
+  }
+ ]
+}

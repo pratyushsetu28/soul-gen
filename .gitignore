@@ -1,0 +1,31 @@
+__pycache__/
+.venv/
+runs/
+render/node_modules/
+render/out/
+videos/
+# Rendered outputs are not part of the source release.
+render/src/generated/*
+!render/src/generated/icon-corpus.json
+
+# Local credentials, personal data and build artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.keystore
+*.jks
+*.sqlite3
+*.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.claude/
+.idea/
+.DS_Store
+logs/

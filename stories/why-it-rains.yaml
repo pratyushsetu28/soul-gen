@@ -1,0 +1,48 @@
+# The same engine, a different audience.
+#
+# This story shares the cast and settings of `little-cloud` but targets curious
+# adults: longer lines, no answer-gaps, no on-screen words, a calmer camera.
+# Nothing in the code changes -- the audience lives in the data and the theme.
+#
+# It exists mainly as a regression: if a change to the builder ever assumes a
+# preschool shape (short lines, questions, big numerals), this file breaks.
+
+id: why-it-rains
+title: Why It Actually Rains
+theme: ink-and-paper        # a completely different look, same story engine
+age_range: [16, 99]
+
+cast:
+  cloud:
+    poses:
+      calm:    story/cloud_calm.png
+      squeeze: story/cloud_squeeze.png
+      happy:   story/cloud_happy.png
+    place: { x: 280, y: 520, w: 540, h: 400, depth: 0.4, motion: bob }
+
+settings:
+  dry:   { sky: story/sky_day.png,  far: story/hills_far_dry.png,   near: story/hills_near_dry.png }
+  wet:   { sky: story/sky_grey.png, far: story/hills_far_green.png, near: story/hills_near_green.png }
+
+script:
+  - say: "A cloud is not a bag of water waiting to be emptied."
+    set: dry
+    cloud: calm
+    push: 0.2
+  - say: "It is a suspension of droplets far too small to fall."
+    set: dry
+    cloud: calm
+    push: 0.2
+  - say: "Rain needs those droplets to find each other and merge."
+    set: dry
+    cloud: squeeze
+    push: 0.3
+    ink: [{ kind: circle, x: 540, y: 720, w: 420, h: 320, role: emphasis, at: 1.4 }]
+  - say: "Once a droplet grows past about a millimetre, gravity finally wins."
+    set: wet
+    cloud: happy
+    push: 0.25
+  - say: "That is the whole trick: rain is a coalescence problem, not a storage one."
+    set: wet
+    cloud: happy
+    push: 0.25

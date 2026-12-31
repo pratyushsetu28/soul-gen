@@ -1,0 +1,36 @@
+{
+  "name": "soul-gen-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "import-icons": "node scripts/import-icons.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/animation-utils": "^4.0.518",
+    "@remotion/cli": "^4.0.518",
+    "@remotion/fonts": "^4.0.518",
+    "@remotion/layout-utils": "^4.0.518",
+    "@remotion/media-utils": "^4.0.518",
+    "@remotion/noise": "^4.0.518",
+    "@remotion/paths": "^4.0.518",
+    "@remotion/shapes": "^4.0.518",
+    "@remotion/transitions": "^4.0.518",
+    "@tabler/icons": "^3.46.0",
+    "feather-icons": "^4.29.2",
+    "lucide-static": "^1.37.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "remotion": "^4.0.518",
+    "roughjs": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2"
+  }
+}

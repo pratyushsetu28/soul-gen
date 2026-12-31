@@ -1,0 +1,127 @@
+# Why there is a piece of the United States you cannot drive to.
+#
+# A "why does X exist" explainer, not a fact list. The distinction matters:
+# fact assertion is where the AI-slop flood sits and where an LLM most
+# confidently repeats fabricated quotes and debunked myths. A causal
+# explanation is harder to get catastrophically wrong and harder to fake.
+#
+# Every factual line cites a source. `approved_by` is empty until a human has
+# read the script and checked the citations -- build_story refuses to render
+# without it.
+
+id: northwest-angle
+title: The Piece of America You Can't Drive To
+theme: why-world
+
+# HUMAN REVIEW GATE -- fill these in only after reading every line and
+# following every source. Automation without human editorial input is the
+# exact pattern YouTube's inauthentic-content policy targets.
+approved_by: null
+approved_on: null
+
+cast: {}
+
+settings:
+  straight: { full: why/border_straight.png }
+  notch:    { full: why/border_notch.png }
+  wrongmap: { full: why/map_wrong.png }
+
+script:
+  # --- HOOK: the puzzle, stated in one sentence, inside 2 seconds ---------
+  - say: "There is a piece of America you cannot drive to."
+    show: "?"
+    set: notch
+    push: 0.3
+    factual: true
+    sources:
+      - cite: "US Census Bureau / Minnesota DNR — Northwest Angle, Lake of the Woods County, MN"
+        url: "https://www.dnr.state.mn.us/lakefind/lake.html?id=39000200"
+        note: "Reachable by road only via Manitoba, or across the lake."
+
+  # --- THE SETUP: the border rule that should have prevented this --------
+  - say: "The border here is the forty-ninth parallel."
+    show: "49°N"
+    set: straight
+    push: 0.25
+    factual: true
+    sources:
+      - cite: "Treaty of 1818 (Anglo-American Convention), Article II"
+        url: "https://en.wikipedia.org/wiki/Treaty_of_1818"
+        note: "Set the 49th parallel from Lake of the Woods west to the Rockies."
+
+  # --- THE CAUSE: a treaty written from a map that was wrong -------------
+  - say: "But an earlier treaty came first."
+    set: wrongmap
+    push: 0.35
+    factual: false
+
+  - say: "In 1783 the border ran west from Lake of the Woods to the Mississippi."
+    show: "1783"
+    set: wrongmap
+    push: 0.35
+    factual: true
+    sources:
+      - cite: "Treaty of Paris (1783), Article II"
+        url: "https://www.archives.gov/milestone-documents/treaty-of-paris"
+        note: "Boundary runs west from Lake of the Woods to the Mississippi."
+
+  - say: "The problem: the Mississippi does not go that far north."
+    show: "it doesn't"
+    set: wrongmap
+    push: 0.4
+    factual: true
+    sources:
+      - cite: "USGS — Mississippi River source, Lake Itasca, Minnesota (47.2°N)"
+        url: "https://www.usgs.gov/special-topics/water-science-school/science/mississippi-river"
+        note: "Source lies well south of Lake of the Woods (~49.4°N). The line could never meet it."
+
+  - say: "The negotiators were working from a map that got the river wrong."
+    set: wrongmap
+    push: 0.4
+    factual: true
+    sources:
+      - cite: "Mitchell Map (1755), used in the 1783 negotiations"
+        url: "https://en.wikipedia.org/wiki/Mitchell_Map"
+        note: "The map placed the Mississippi's source far north of its true position."
+
+  # --- THE RESOLUTION: how the fix created the notch --------------------
+  - say: "So in 1818 they patched it."
+    show: "1818"
+    set: notch
+    push: 0.35
+    factual: true
+    sources:
+      - cite: "Treaty of 1818, Article II"
+        url: "https://en.wikipedia.org/wiki/Treaty_of_1818"
+
+  - say: "Run a line north from the lake, then follow the parallel."
+    set: notch
+    push: 0.35
+    factual: true
+    sources:
+      - cite: "Treaty of 1818, Article II — boundary description"
+        url: "https://en.wikipedia.org/wiki/Treaty_of_1818"
+
+  - say: "The patch stranded a rectangle of Minnesota above the line."
+    set: notch
+    push: 0.45
+    factual: true
+    sources:
+      - cite: "Minnesota Historical Society — the Northwest Angle"
+        url: "https://www.mnopedia.org/place/northwest-angle"
+
+  # --- THE PAYOFF: what it means now ------------------------------------
+  - say: "About a hundred and twenty people live there."
+    show: "~120"
+    set: notch
+    push: 0.3
+    factual: true
+    sources:
+      - cite: "US Census Bureau, Angle Township, Lake of the Woods County, MN"
+        url: "https://data.census.gov/"
+        note: "Population figure is approximate; verify against the latest census before publishing."
+
+  - say: "A treaty error, still visible on the map two centuries later."
+    set: notch
+    push: 0.3
+    factual: false

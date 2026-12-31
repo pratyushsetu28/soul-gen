@@ -1,0 +1,114 @@
+# Why India narrows to 21 kilometres.
+#
+# A causal explainer: Partition drew a border that left India's northeast
+# attached by a thread. The map does the explaining -- the shape IS the
+# argument, which is what makes this worth a video rather than a sentence.
+#
+# The 21km figure was MEASURED from Natural Earth country polygons (the gap
+# between Nepal's eastern edge and Bangladesh's western edge at 26.65N),
+# not recalled. Widely-repeated numbers are exactly what an LLM gets wrong.
+
+id: siliguri-corridor
+title: The 21 Kilometres Holding India Together
+theme: why-world
+
+# HUMAN REVIEW GATE -- set only after reading every line and checking every
+# source. This topic touches a live border dispute, so the review matters more
+# than usual: say what is documented, not what is claimed.
+approved_by: null
+approved_on: null
+
+cast: {}
+
+settings:
+  whole:     { full: india/india_whole.png }
+  northeast: { full: india/india_northeast.png }
+  neck:      { full: india/india_neck.png }
+
+script:
+  # --- HOOK: the puzzle, one sentence, inside 2 seconds ----------------
+  - say: "India is a country of one point four billion people."
+    show: "1.4bn"
+    set: whole
+    push: 0.3
+    factual: true
+    sources:
+      - cite: "UN World Population Prospects 2024 — India"
+        url: "https://population.un.org/wpp/"
+        note: "Verify the current figure before publishing; it moves."
+
+  - say: "And at one point, it is twenty-one kilometres wide."
+    show: "21 km"
+    set: neck
+    push: 0.4
+    factual: true
+    sources:
+      - cite: "Measured from Natural Earth 10m admin-0 polygons at 26.65°N"
+        note: "Gap between Nepal's eastern edge (88.17°E) and Bangladesh's western edge (88.39°E) = 21 km. Commonly cited as 20-22 km."
+
+  # --- THE SETUP: what is on the far side ------------------------------
+  - say: "East of that gap are eight Indian states."
+    set: northeast
+    push: 0.3
+    factual: true
+    sources:
+      - cite: "Ministry of Development of North Eastern Region, Government of India"
+        url: "https://mdoner.gov.in/about-north-east"
+        note: "Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura, Sikkim."
+
+  - say: "Around forty-five million people."
+    show: "45m"
+    set: northeast
+    push: 0.3
+    factual: true
+    sources:
+      - cite: "Census of India 2011, north-eastern states aggregate"
+        url: "https://censusindia.gov.in/"
+        note: "~45.6m in 2011. Update from the next census before publishing."
+
+  # --- THE CAUSE: a border drawn in six weeks --------------------------
+  - say: "The gap exists because of where a line was drawn in 1947."
+    show: "1947"
+    set: neck
+    push: 0.35
+    factual: true
+    sources:
+      - cite: "Radcliffe Line — Partition of Bengal, Indian Independence Act 1947"
+        url: "https://www.britannica.com/event/Partition-of-India"
+
+  - say: "Partition gave East Bengal to Pakistan, and later it became Bangladesh."
+    set: neck
+    push: 0.35
+    factual: true
+    sources:
+      - cite: "Britannica — Partition of India; Bangladesh Liberation War, 1971"
+        url: "https://www.britannica.com/place/Bangladesh/The-war-of-independence"
+
+  - say: "That left the northeast joined to the rest of India by a corridor."
+    set: neck
+    push: 0.4
+    factual: true
+    sources:
+      - cite: "Siliguri Corridor — geography of the India-Bangladesh-Nepal junction"
+        url: "https://www.britannica.com/place/Siliguri"
+
+  # --- THE CONSEQUENCE: why it still matters ---------------------------
+  - say: "Every road and rail line to those states runs through it."
+    set: neck
+    push: 0.45
+    factual: true
+    sources:
+      - cite: "Indian Railways — Northeast Frontier Railway network map"
+        url: "https://nfr.indianrailways.gov.in/"
+        note: "Rail access to the northeast passes through the corridor."
+
+  - say: "So does the fuel, the freight, and the food."
+    set: neck
+    push: 0.45
+    factual: false
+
+  # --- CLOSE: the point, without editorialising ------------------------
+  - say: "A border drawn in a hurry, still shaping a country today."
+    set: whole
+    push: 0.3
+    factual: false

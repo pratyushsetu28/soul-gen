@@ -1,0 +1,1004 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "story_id": "indian-railways",
+ "title": "The Railway Myth Everyone Repeats",
+ "theme": {
+  "version": 1,
+  "id": "why-world",
+  "identity": {
+   "series_name": "Why The World Is Like That",
+   "audience": "curious adults who like knowing how things got this way",
+   "voice_notes": "Measured and confident, never breathless. State the puzzle, then resolve it. No \"you won't believe\" and no rhetorical questions the video does not answer. A viewer should be able to repeat the explanation to someone else afterward.\n",
+   "domain_hint": "history, geography, and why things are where they are",
+   "forbidden_moves": [
+    "no quotations unless verified against a primary source -- the famous ones (let them eat cake, cherry tree) are fabrications",
+    "no 'top N facts' listicles: that is where the slop is, and it is the format YouTube's inauthentic-content policy names",
+    "never state a contested claim as settled; say who disputes it",
+    "no round numbers presented as precise, no 'scientists say' without a who",
+    "do not repeat a myth even to debunk it in the hook -- the myth is what gets remembered"
+   ],
+   "example_titles": [
+    "Why does the US-Canada border have that one weird notch?",
+    "Why is Alaska's panhandle shaped like that?",
+    "Why do most old cities sit on the north bank?"
+   ],
+   "tts_profile": {
+    "blend": null,
+    "voice": "af_sky",
+    "speed": 1.0,
+    "pause": 0.45
+   }
+  },
+  "skin": {
+   "ground": {
+    "base": "#F4EFE4",
+    "texture": "paper",
+    "textureOpacity": 0.3,
+    "vignette": 0.16,
+    "grainSeed": 1847
+   },
+   "palette": {
+    "fillAlpha": 0.16,
+    "cvdSafeBy": "hue",
+    "roles": {
+     "neutral": "#23201C",
+     "subject": "#1F5673",
+     "villain": "#9E2B25",
+     "hero": "#2E6B4F",
+     "emphasis": "#B5651D",
+     "quantity": "#1F5673",
+     "contrastA": "#1F5673",
+     "contrastB": "#B5651D",
+     "muted": "#8A8175",
+     "accent": "#B5651D",
+     "surface": "#5E564B",
+     "warning": "#8A5A00"
+    }
+   },
+   "ink": {
+    "color": "#23201C",
+    "widthScale": 1.0,
+    "roughness": 1.1,
+    "bowing": 0.9,
+    "jitterSeed": 7,
+    "pressureVariance": 0.28
+   },
+   "type": {
+    "display": {
+     "family": "Playfair Display",
+     "weight": 700,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "body": {
+     "family": "Inter",
+     "weight": 500,
+     "letterSpacing": 0.0,
+     "sizeScale": 1.0
+    },
+    "mono": {
+     "family": "JetBrains Mono",
+     "weight": 500,
+     "letterSpacing": 0.0,
+     "sizeScale": 0.92
+    },
+    "captionStyle": {
+     "backing": "plate",
+     "activeRole": "accent",
+     "spokenOpacity": 1.0,
+     "upcomingOpacity": 0.5,
+     "maxLines": 2,
+     "fontSize": 36
+    }
+   },
+   "motion": {
+    "drawFraction": 0.68,
+    "dwellGap": 0.05,
+    "easing": "outSketch",
+    "penNib": true,
+    "cameraIntensity": 0.5,
+    "parallaxDepth": 0.3
+   },
+   "transitions": {
+    "default": {
+     "kind": "crossDissolve",
+     "durationMs": 220,
+     "direction": null
+    },
+    "allowed": [
+     "cut",
+     "crossDissolve",
+     "inkWipe",
+     "maskGrow",
+     "paperSlide"
+    ],
+    "byBeatPair": {}
+   },
+   "assets": {
+    "providers": [
+     "local"
+    ],
+    "allowed_licenses": [
+     "CC0",
+     "public-domain",
+     "CC-BY",
+     "CC-BY-SA",
+     "operator-owned"
+    ],
+    "allow_generated_photo": false,
+    "photo_treatment": "duotone",
+    "photo_frame": "drawn",
+    "illustration_style_prompt": "loose ink sketch, single weight line, off-white paper, no shading",
+    "max_photos_per_video": 4,
+    "max_photo_fraction": 0.4,
+    "showCredit": true
+   }
+  },
+  "roles": {
+   "neutral": {
+    "ink": "#23201C",
+    "fill": "#23201C29",
+    "label": "#23201C"
+   },
+   "subject": {
+    "ink": "#1F5673",
+    "fill": "#1F567329",
+    "label": "#1F5673"
+   },
+   "villain": {
+    "ink": "#9E2B25",
+    "fill": "#9E2B2529",
+    "label": "#9E2B25"
+   },
+   "hero": {
+    "ink": "#2E6B4F",
+    "fill": "#2E6B4F29",
+    "label": "#2E6B4F"
+   },
+   "emphasis": {
+    "ink": "#B5651D",
+    "fill": "#B5651D29",
+    "label": "#884C16"
+   },
+   "quantity": {
+    "ink": "#1F5673",
+    "fill": "#1F567329",
+    "label": "#1F5673"
+   },
+   "contrastA": {
+    "ink": "#1F5673",
+    "fill": "#1F567329",
+    "label": "#1F5673"
+   },
+   "contrastB": {
+    "ink": "#B5651D",
+    "fill": "#B5651D29",
+    "label": "#884C16"
+   },
+   "muted": {
+    "ink": "#8A8175",
+    "fill": "#8A817529",
+    "label": "#615A52"
+   },
+   "accent": {
+    "ink": "#B5651D",
+    "fill": "#B5651D29",
+    "label": "#884C16"
+   },
+   "surface": {
+    "ink": "#5E564B",
+    "fill": "#5E564B29",
+    "label": "#5E564B"
+   },
+   "warning": {
+    "ink": "#8A5A00",
+    "fill": "#8A5A0029",
+    "label": "#835600"
+   }
+  },
+  "warnings": []
+ },
+ "audio": "audio/indian-railways.wav",
+ "audio_duration": 36.841,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.885,
+   "caption": "You have heard Indian Railways is the world's biggest employer.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\">\n   <div class=\"big\" style=\"top:250px;font-size:88px;letter-spacing:.04em\">THE RAILWAY</div>\n   <div class=\"big\" style=\"top:360px;font-size:124px;color:#B5651D\">MYTH</div>\n   <div class=\"kicker\" style=\"top:520px;font-size:38px;letter-spacing:.05em;\n        text-transform:none;font-style:italic\">everyone repeats</div>\n   <div style=\"position:absolute;left:300px;top:610px;width:480px;height:6px;background:#B5651D\"></div>\n   <div class=\"rail\"><i style=\"left:530px;top:1006px;width:19px;height:2px;background:#BAAA92\"></i><i style=\"left:517px;top:1017px;width:47px;height:2px;background:#BAAA92\"></i><i style=\"left:500px;top:1033px;width:80px;height:2px;background:#BAAA92\"></i><i style=\"left:482px;top:1052px;width:116px;height:2px;background:#BAAA92\"></i><i style=\"left:463px;top:1075px;width:155px;height:2px;background:#BAAA92\"></i><i style=\"left:442px;top:1100px;width:196px;height:2px;background:#BAAA92\"></i><i style=\"left:420px;top:1128px;width:239px;height:2px;background:#BAAA92\"></i><i style=\"left:398px;top:1159px;width:285px;height:3px;background:#BAAA92\"></i><i style=\"left:374px;top:1192px;width:332px;height:3px;background:#BAAA92\"></i><i style=\"left:350px;top:1227px;width:381px;height:3px;background:#BAAA92\"></i><i style=\"left:325px;top:1264px;width:431px;height:4px;background:#BAAA92\"></i><i style=\"left:299px;top:1303px;width:482px;height:4px;background:#BAAA92\"></i><i style=\"left:272px;top:1345px;width:535px;height:4px;background:#BAAA92\"></i><i style=\"left:245px;top:1388px;width:590px;height:5px;background:#BAAA92\"></i><i style=\"left:218px;top:1434px;width:645px;height:5px;background:#BAAA92\"></i><i style=\"left:189px;top:1481px;width:701px;height:6px;background:#BAAA92\"></i><i style=\"left:161px;top:1530px;width:759px;height:6px;background:#BAAA92\"></i><i style=\"left:131px;top:1581px;width:817px;height:6px;background:#BAAA92\"></i><i style=\"left:102px;top:1633px;width:877px;height:7px;background:#BAAA92\"></i><i style=\"left:71px;top:1687px;width:937px;height:7px;background:#BAAA92\"></i><i style=\"left:41px;top:1743px;width:999px;height:7px;background:#BAAA92\"></i><i style=\"left:10px;top:1800px;width:1061px;height:8px;background:#BAAA92\"></i><i style=\"left:-22px;top:1859px;width:1124px;height:8px;background:#BAAA92\"></i><i style=\"left:-54px;top:1920px;width:1188px;height:9px;background:#BAAA92\"></i><svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"><polyline points=\"0,1920 540,1000 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/></svg></div></div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [
+    {
+     "params": {
+      "kind": "kineticText",
+      "x": 540.0,
+      "y": 700.0,
+      "text": "The biggest employer?",
+      "motion": "riseIn",
+      "size": "lg"
+     },
+     "role": "neutral",
+     "zone": "safe",
+     "claim_ids": []
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.2
+  },
+  {
+   "start": 3.885,
+   "end": 8.089,
+   "caption": "It is not. Walmart is roughly one point seven times bigger.",
+   "headline": "not true",
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\"><div class=\"rail\"><i style=\"left:530px;top:1185px;width:19px;height:2px;background:#BAAA92\"></i><i style=\"left:517px;top:1194px;width:47px;height:2px;background:#BAAA92\"></i><i style=\"left:500px;top:1207px;width:80px;height:2px;background:#BAAA92\"></i><i style=\"left:482px;top:1222px;width:116px;height:2px;background:#BAAA92\"></i><i style=\"left:463px;top:1240px;width:155px;height:2px;background:#BAAA92\"></i><i style=\"left:442px;top:1261px;width:196px;height:2px;background:#BAAA92\"></i><i style=\"left:420px;top:1283px;width:239px;height:2px;background:#BAAA92\"></i><i style=\"left:398px;top:1308px;width:285px;height:3px;background:#BAAA92\"></i><i style=\"left:374px;top:1334px;width:332px;height:3px;background:#BAAA92\"></i><i style=\"left:350px;top:1362px;width:381px;height:3px;background:#BAAA92\"></i><i style=\"left:325px;top:1392px;width:431px;height:4px;background:#BAAA92\"></i><i style=\"left:299px;top:1424px;width:482px;height:4px;background:#BAAA92\"></i><i style=\"left:272px;top:1457px;width:535px;height:4px;background:#BAAA92\"></i><i style=\"left:245px;top:1492px;width:590px;height:5px;background:#BAAA92\"></i><i style=\"left:218px;top:1529px;width:645px;height:5px;background:#BAAA92\"></i><i style=\"left:189px;top:1567px;width:701px;height:6px;background:#BAAA92\"></i><i style=\"left:161px;top:1606px;width:759px;height:6px;background:#BAAA92\"></i><i style=\"left:131px;top:1647px;width:817px;height:6px;background:#BAAA92\"></i><i style=\"left:102px;top:1689px;width:877px;height:7px;background:#BAAA92\"></i><i style=\"left:71px;top:1733px;width:937px;height:7px;background:#BAAA92\"></i><i style=\"left:41px;top:1778px;width:999px;height:7px;background:#BAAA92\"></i><i style=\"left:10px;top:1824px;width:1061px;height:8px;background:#BAAA92\"></i><i style=\"left:-22px;top:1871px;width:1124px;height:8px;background:#BAAA92\"></i><i style=\"left:-54px;top:1920px;width:1188px;height:9px;background:#BAAA92\"></i><svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"><polyline points=\"0,1920 540,1180 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/></svg></div></div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [
+    {
+     "params": {
+      "kind": "barCompare",
+      "x": 150.0,
+      "y": 700.0,
+      "items": [
+       {
+        "label": "Walmart",
+        "value": 2100000.0
+       },
+       {
+        "label": "Indian Railways",
+        "value": 1252180.0
+       }
+      ],
+      "highlightIdx": 0,
+      "deltaLabel": "1.7x bigger",
+      "highlightRole": "villain",
+      "baseRole": "subject"
+     },
+     "role": "neutral",
+     "zone": "safe",
+     "claim_ids": []
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 8.089,
+   "end": 11.505,
+   "caption": "The real figure is one and a quarter million people.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\"><div class=\"rail\"><i style=\"left:530px;top:1185px;width:19px;height:2px;background:#BAAA92\"></i><i style=\"left:517px;top:1194px;width:47px;height:2px;background:#BAAA92\"></i><i style=\"left:500px;top:1207px;width:80px;height:2px;background:#BAAA92\"></i><i style=\"left:482px;top:1222px;width:116px;height:2px;background:#BAAA92\"></i><i style=\"left:463px;top:1240px;width:155px;height:2px;background:#BAAA92\"></i><i style=\"left:442px;top:1261px;width:196px;height:2px;background:#BAAA92\"></i><i style=\"left:420px;top:1283px;width:239px;height:2px;background:#BAAA92\"></i><i style=\"left:398px;top:1308px;width:285px;height:3px;background:#BAAA92\"></i><i style=\"left:374px;top:1334px;width:332px;height:3px;background:#BAAA92\"></i><i style=\"left:350px;top:1362px;width:381px;height:3px;background:#BAAA92\"></i><i style=\"left:325px;top:1392px;width:431px;height:4px;background:#BAAA92\"></i><i style=\"left:299px;top:1424px;width:482px;height:4px;background:#BAAA92\"></i><i style=\"left:272px;top:1457px;width:535px;height:4px;background:#BAAA92\"></i><i style=\"left:245px;top:1492px;width:590px;height:5px;background:#BAAA92\"></i><i style=\"left:218px;top:1529px;width:645px;height:5px;background:#BAAA92\"></i><i style=\"left:189px;top:1567px;width:701px;height:6px;background:#BAAA92\"></i><i style=\"left:161px;top:1606px;width:759px;height:6px;background:#BAAA92\"></i><i style=\"left:131px;top:1647px;width:817px;height:6px;background:#BAAA92\"></i><i style=\"left:102px;top:1689px;width:877px;height:7px;background:#BAAA92\"></i><i style=\"left:71px;top:1733px;width:937px;height:7px;background:#BAAA92\"></i><i style=\"left:41px;top:1778px;width:999px;height:7px;background:#BAAA92\"></i><i style=\"left:10px;top:1824px;width:1061px;height:8px;background:#BAAA92\"></i><i style=\"left:-22px;top:1871px;width:1124px;height:8px;background:#BAAA92\"></i><i style=\"left:-54px;top:1920px;width:1188px;height:9px;background:#BAAA92\"></i><svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"><polyline points=\"0,1920 540,1180 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/></svg></div></div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [
+    {
+     "params": {
+      "kind": "counter",
+      "x": 540.0,
+      "y": 900.0,
+      "from": 0.0,
+      "to": 1252180.0,
+      "suffix": null,
+      "prefix": null,
+      "decimals": 0,
+      "label": "employees"
+     },
+     "role": "emphasis",
+     "zone": "safe",
+     "claim_ids": []
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 11.505,
+   "end": 15.24,
+   "caption": "Which is still one of the ten largest workforces on Earth.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\">\n   <div class=\"kicker\" style=\"top:640px\">World's largest employers</div>\n   <div style=\"position:absolute;left:60px;top:730px;width:960px;\n        background:#34302C;padding:26px 0;border-radius:6px\"><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">1</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">WALMART</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">2</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">AMAZON</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">3</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">PETROCHINA</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">4</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">STATE GRID</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">5</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">FOXCONN</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">6</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">VOLKSWAGEN</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           background:#B5651D18;border-left:6px solid #B5651D;\">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">7</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#D98A3C;\n             font-weight:700\">INDIAN RAILWAYS</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">8</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">US POSTAL</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">9</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">ACCENTURE</div></div><div style=\"display:flex;align-items:center;padding:13px 46px;\n           \">\n        <div style=\"width:70px;color:#8A8175;font-size:32px\">10</div>\n        <div style=\"font-size:36px;letter-spacing:.05em;\n             color:#CEC8BC;\n             font-weight:400\">TATA</div></div></div></div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 15.24,
+   "end": 18.399,
+   "caption": "Here is the number that should impress you instead.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\">\n   <div style=\"position:absolute;left:40px;top:820px;width:1000px;height:420px;\n        background:#C6BAA8;border:6px solid #78706A;border-radius:10px\"></div><div style=\"position:absolute;left:92px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:252px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:412px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:572px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:732px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:892px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:40px;top:1240px;width:1000px;height:50px;\n        background:#78706A\"></div><div style=\"position:absolute;left:162px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:382px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:622px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:842px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:0;top:1370px;width:1080px;height:8px;background:#78706A\"></div>\n        <div style=\"position:absolute;left:0;top:1398px;width:1080px;height:8px;background:#78706A\"></div>\n   </div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [],
+   "ink": [],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 18.399,
+   "end": 22.391,
+   "caption": "Seven point four billion passenger journeys in a single year.",
+   "headline": "7.4 billion",
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}</style>\n<div class=\"ab\"> <div style=\"position:absolute;left:0;right:0;top:230px;text-align:center; font-size:80px;font-weight:700\">69,181 km</div> <div style=\"position:absolute;left:0;right:0;top:340px;text-align:center; font-size:38px;color:#8A8175\">of route</div> <svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"> <line x1=\"540\" y1=\"1000\" x2=\"69\" y2=\"1100\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1043\" y2=\"1537\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1101\" y2=\"1020\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"788\" y2=\"834\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-54\" y2=\"810\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1011\" y2=\"1111\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"387\" y2=\"542\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"485\" y2=\"685\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"565\" y2=\"1293\" stroke=\"#78706A\" stroke-width=\"6\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-274\" y2=\"971\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-71\" y2=\"649\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"13\" y2=\"1425\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"889\" y2=\"1233\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"221\" y2=\"444\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"264\" y2=\"1133\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"499\" y2=\"1345\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"395\" y2=\"1658\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"787\" y2=\"1677\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"753\" y2=\"819\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"138\" y2=\"1345\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1049\" y2=\"1068\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"812\" y2=\"837\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"267\" y2=\"829\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-162\" y2=\"660\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"617\" y2=\"1228\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1045\" y2=\"1263\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"849\" y2=\"1031\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-272\" y2=\"1015\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"103\" y2=\"1216\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"337\" y2=\"782\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"221\" y2=\"843\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-107\" y2=\"525\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1099\" y2=\"1178\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"266\" y2=\"805\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"442\" y2=\"1766\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"873\" y2=\"996\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"311\" y2=\"282\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"592\" y2=\"1562\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1002\" y2=\"1115\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"258\" y2=\"509\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"588\" y2=\"723\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"94\" y2=\"1574\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"82\" y2=\"759\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"-156\" y2=\"1442\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"298\" y2=\"890\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"680\" y2=\"608\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"185\" y2=\"1142\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"113\" y2=\"1141\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1081\" y2=\"1304\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1123\" y2=\"1397\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"1259\" y2=\"1104\" stroke=\"#C8C0B0\" stroke-width=\"3\"/>\n<line x1=\"540\" y1=\"1000\" x2=\"738\" y2=\"530\" stroke=\"#C8C0B0\" stroke-width=\"3\"/> <circle cx=\"540\" cy=\"1000\" r=\"16\" fill=\"#B5651D\"/> </svg>\n</div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [
+    {
+     "params": {
+      "kind": "counter",
+      "x": 540.0,
+      "y": 900.0,
+      "from": 0.0,
+      "to": 7.41,
+      "suffix": "bn",
+      "prefix": null,
+      "decimals": 2,
+      "label": "journeys a year"
+     },
+     "role": "emphasis",
+     "zone": "safe",
+     "claim_ids": []
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.4
+  },
+  {
+   "start": 22.391,
+   "end": 25.529,
+   "caption": "Across sixty-nine thousand kilometres of route.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\"><div class=\"rail\"><i style=\"left:530px;top:1185px;width:19px;height:2px;background:#BAAA92\"></i><i style=\"left:517px;top:1194px;width:47px;height:2px;background:#BAAA92\"></i><i style=\"left:500px;top:1207px;width:80px;height:2px;background:#BAAA92\"></i><i style=\"left:482px;top:1222px;width:116px;height:2px;background:#BAAA92\"></i><i style=\"left:463px;top:1240px;width:155px;height:2px;background:#BAAA92\"></i><i style=\"left:442px;top:1261px;width:196px;height:2px;background:#BAAA92\"></i><i style=\"left:420px;top:1283px;width:239px;height:2px;background:#BAAA92\"></i><i style=\"left:398px;top:1308px;width:285px;height:3px;background:#BAAA92\"></i><i style=\"left:374px;top:1334px;width:332px;height:3px;background:#BAAA92\"></i><i style=\"left:350px;top:1362px;width:381px;height:3px;background:#BAAA92\"></i><i style=\"left:325px;top:1392px;width:431px;height:4px;background:#BAAA92\"></i><i style=\"left:299px;top:1424px;width:482px;height:4px;background:#BAAA92\"></i><i style=\"left:272px;top:1457px;width:535px;height:4px;background:#BAAA92\"></i><i style=\"left:245px;top:1492px;width:590px;height:5px;background:#BAAA92\"></i><i style=\"left:218px;top:1529px;width:645px;height:5px;background:#BAAA92\"></i><i style=\"left:189px;top:1567px;width:701px;height:6px;background:#BAAA92\"></i><i style=\"left:161px;top:1606px;width:759px;height:6px;background:#BAAA92\"></i><i style=\"left:131px;top:1647px;width:817px;height:6px;background:#BAAA92\"></i><i style=\"left:102px;top:1689px;width:877px;height:7px;background:#BAAA92\"></i><i style=\"left:71px;top:1733px;width:937px;height:7px;background:#BAAA92\"></i><i style=\"left:41px;top:1778px;width:999px;height:7px;background:#BAAA92\"></i><i style=\"left:10px;top:1824px;width:1061px;height:8px;background:#BAAA92\"></i><i style=\"left:-22px;top:1871px;width:1124px;height:8px;background:#BAAA92\"></i><i style=\"left:-54px;top:1920px;width:1188px;height:9px;background:#BAAA92\"></i><svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"><polyline points=\"0,1920 540,1180 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/></svg></div></div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 25.529,
+   "end": 27.92,
+   "caption": "About twenty million every day.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}</style>\n<div class=\"ab\"> <svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"> <circle cx=\"63\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"52,1007 74,1007 71,971 55,971\" fill=\"#B2A898\"/>\n<circle cx=\"126\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"115,1007 137,1007 134,971 118,971\" fill=\"#B2A898\"/>\n<circle cx=\"199\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"188,1007 210,1007 207,971 191,971\" fill=\"#B2A898\"/>\n<circle cx=\"344\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"333,1007 355,1007 352,971 336,971\" fill=\"#B2A898\"/>\n<circle cx=\"423\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"412,1007 434,1007 431,971 415,971\" fill=\"#B2A898\"/>\n<circle cx=\"468\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"457,1007 479,1007 476,971 460,971\" fill=\"#B2A898\"/>\n<circle cx=\"537\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"526,1007 548,1007 545,971 529,971\" fill=\"#B2A898\"/>\n<circle cx=\"628\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"617,1007 639,1007 636,971 620,971\" fill=\"#B2A898\"/>\n<circle cx=\"669\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"658,1007 680,1007 677,971 661,971\" fill=\"#B2A898\"/>\n<circle cx=\"761\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"750,1007 772,1007 769,971 753,971\" fill=\"#B2A898\"/>\n<circle cx=\"809\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"798,1007 820,1007 817,971 801,971\" fill=\"#B2A898\"/>\n<circle cx=\"891\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"880,1007 902,1007 899,971 883,971\" fill=\"#B2A898\"/>\n<circle cx=\"81\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"68,1090 94,1090 90,1046 72,1046\" fill=\"#B2A898\"/>\n<circle cx=\"143\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"130,1090 156,1090 152,1046 134,1046\" fill=\"#B2A898\"/>\n<circle cx=\"269\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"256,1090 282,1090 278,1046 260,1046\" fill=\"#B2A898\"/>\n<circle cx=\"400\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"388,1090 412,1090 408,1046 392,1046\" fill=\"#B2A898\"/>\n<circle cx=\"487\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"474,1090 500,1090 496,1046 478,1046\" fill=\"#B2A898\"/>\n<circle cx=\"554\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"542,1090 566,1090 562,1046 546,1046\" fill=\"#B2A898\"/>\n<circle cx=\"672\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"660,1090 684,1090 680,1046 664,1046\" fill=\"#B2A898\"/>\n<circle cx=\"760\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"748,1090 772,1090 768,1046 752,1046\" fill=\"#B2A898\"/>\n<circle cx=\"822\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"810,1090 834,1090 830,1046 814,1046\" fill=\"#B2A898\"/>\n<circle cx=\"877\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"864,1090 890,1090 886,1046 868,1046\" fill=\"#B2A898\"/>\n<circle cx=\"948\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"936,1090 960,1090 956,1046 940,1046\" fill=\"#B2A898\"/>\n<circle cx=\"1036\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"1024,1090 1048,1090 1044,1046 1028,1046\" fill=\"#B2A898\"/>\n<circle cx=\"67\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"52,1173 82,1173 77,1123 57,1123\" fill=\"#B2A898\"/>\n<circle cx=\"265\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"250,1173 280,1173 275,1123 255,1123\" fill=\"#B2A898\"/>\n<circle cx=\"354\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"339,1173 369,1173 364,1123 344,1123\" fill=\"#B2A898\"/>\n<circle cx=\"471\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"456,1173 486,1173 481,1123 461,1123\" fill=\"#B2A898\"/>\n<circle cx=\"538\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"523,1173 553,1173 548,1123 528,1123\" fill=\"#B2A898\"/>\n<circle cx=\"614\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"599,1173 629,1173 624,1123 604,1123\" fill=\"#B2A898\"/>\n<circle cx=\"685\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"670,1173 700,1173 695,1123 675,1123\" fill=\"#B2A898\"/>\n<circle cx=\"741\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"726,1173 756,1173 751,1123 731,1123\" fill=\"#B2A898\"/>\n<circle cx=\"822\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"807,1173 837,1173 832,1123 812,1123\" fill=\"#B2A898\"/>\n<circle cx=\"889\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"874,1173 904,1173 899,1123 879,1123\" fill=\"#B2A898\"/>\n<circle cx=\"1026\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"1011,1173 1041,1173 1036,1123 1016,1123\" fill=\"#B2A898\"/>\n<circle cx=\"84\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"68,1256 100,1256 95,1198 73,1198\" fill=\"#B2A898\"/>\n<circle cx=\"133\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"117,1256 149,1256 144,1198 122,1198\" fill=\"#B2A898\"/>\n<circle cx=\"209\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"193,1256 225,1256 220,1198 198,1198\" fill=\"#B2A898\"/>\n<circle cx=\"285\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"269,1256 301,1256 296,1198 274,1198\" fill=\"#B2A898\"/>\n<circle cx=\"413\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"397,1256 429,1256 424,1198 402,1198\" fill=\"#B2A898\"/>\n<circle cx=\"466\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"450,1256 482,1256 477,1198 455,1198\" fill=\"#B2A898\"/>\n<circle cx=\"555\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"539,1256 571,1256 566,1198 544,1198\" fill=\"#B2A898\"/>\n<circle cx=\"737\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"721,1256 753,1256 748,1198 726,1198\" fill=\"#B2A898\"/>\n<circle cx=\"824\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"808,1256 840,1256 835,1198 813,1198\" fill=\"#B2A898\"/>\n<circle cx=\"893\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"877,1256 909,1256 904,1198 882,1198\" fill=\"#B2A898\"/>\n<circle cx=\"951\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"935,1256 967,1256 962,1198 940,1198\" fill=\"#B2A898\"/>\n<circle cx=\"1022\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"1006,1256 1038,1256 1033,1198 1011,1198\" fill=\"#B2A898\"/>\n<circle cx=\"82\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"63,1339 101,1339 95,1275 69,1275\" fill=\"#B2A898\"/>\n<circle cx=\"142\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"123,1339 161,1339 155,1275 129,1275\" fill=\"#B2A898\"/>\n<circle cx=\"220\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"201,1339 239,1339 233,1275 207,1275\" fill=\"#B2A898\"/>\n<circle cx=\"279\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"260,1339 298,1339 292,1275 266,1275\" fill=\"#B2A898\"/>\n<circle cx=\"347\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"328,1339 366,1339 360,1275 334,1275\" fill=\"#B2A898\"/>\n<circle cx=\"482\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"463,1339 501,1339 495,1275 469,1275\" fill=\"#B2A898\"/>\n<circle cx=\"619\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"600,1339 638,1339 632,1275 606,1275\" fill=\"#B2A898\"/>\n<circle cx=\"670\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"651,1339 689,1339 683,1275 657,1275\" fill=\"#B2A898\"/>\n<circle cx=\"819\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"800,1339 838,1339 832,1275 806,1275\" fill=\"#B2A898\"/>\n<circle cx=\"887\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"868,1339 906,1339 900,1275 874,1275\" fill=\"#B2A898\"/>\n<circle cx=\"1018\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"999,1339 1037,1339 1031,1275 1005,1275\" fill=\"#B2A898\"/>\n<circle cx=\"138\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"117,1422 159,1422 152,1352 124,1352\" fill=\"#B2A898\"/>\n<circle cx=\"210\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"189,1422 231,1422 224,1352 196,1352\" fill=\"#B2A898\"/>\n<circle cx=\"343\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"322,1422 364,1422 357,1352 329,1352\" fill=\"#B2A898\"/>\n<circle cx=\"399\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"378,1422 420,1422 413,1352 385,1352\" fill=\"#B2A898\"/>\n<circle cx=\"485\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"464,1422 506,1422 499,1352 471,1352\" fill=\"#B2A898\"/>\n<circle cx=\"556\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"535,1422 577,1422 570,1352 542,1352\" fill=\"#B2A898\"/>\n<circle cx=\"671\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"650,1422 692,1422 685,1352 657,1352\" fill=\"#B2A898\"/>\n<circle cx=\"874\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"853,1422 895,1422 888,1352 860,1352\" fill=\"#B2A898\"/>\n<circle cx=\"963\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"942,1422 984,1422 977,1352 949,1352\" fill=\"#B2A898\"/>\n<circle cx=\"62\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"40,1505 84,1505 77,1427 47,1427\" fill=\"#B2A898\"/>\n<circle cx=\"144\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"122,1505 166,1505 159,1427 129,1427\" fill=\"#B2A898\"/>\n<circle cx=\"349\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"326,1505 372,1505 364,1427 334,1427\" fill=\"#B2A898\"/>\n<circle cx=\"410\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"388,1505 432,1505 425,1427 395,1427\" fill=\"#B2A898\"/>\n<circle cx=\"483\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"460,1505 506,1505 498,1427 468,1427\" fill=\"#B2A898\"/>\n<circle cx=\"669\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"646,1505 692,1505 684,1427 654,1427\" fill=\"#B2A898\"/>\n<circle cx=\"751\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"728,1505 774,1505 766,1427 736,1427\" fill=\"#B2A898\"/>\n<circle cx=\"823\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"800,1505 846,1505 838,1427 808,1427\" fill=\"#B2A898\"/>\n<circle cx=\"892\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"870,1505 914,1505 907,1427 877,1427\" fill=\"#B2A898\"/>\n<circle cx=\"1017\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"994,1505 1040,1505 1032,1427 1002,1427\" fill=\"#B2A898\"/> <polyline points=\"0,1920 540,1500 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/> </svg>\n</div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 27.92,
+   "end": 30.482,
+   "caption": "Though those are journeys, not people.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}</style>\n<div class=\"ab\"> <svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"> <circle cx=\"63\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"52,1007 74,1007 71,971 55,971\" fill=\"#B2A898\"/>\n<circle cx=\"126\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"115,1007 137,1007 134,971 118,971\" fill=\"#B2A898\"/>\n<circle cx=\"199\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"188,1007 210,1007 207,971 191,971\" fill=\"#B2A898\"/>\n<circle cx=\"344\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"333,1007 355,1007 352,971 336,971\" fill=\"#B2A898\"/>\n<circle cx=\"423\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"412,1007 434,1007 431,971 415,971\" fill=\"#B2A898\"/>\n<circle cx=\"468\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"457,1007 479,1007 476,971 460,971\" fill=\"#B2A898\"/>\n<circle cx=\"537\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"526,1007 548,1007 545,971 529,971\" fill=\"#B2A898\"/>\n<circle cx=\"628\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"617,1007 639,1007 636,971 620,971\" fill=\"#B2A898\"/>\n<circle cx=\"669\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"658,1007 680,1007 677,971 661,971\" fill=\"#B2A898\"/>\n<circle cx=\"761\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"750,1007 772,1007 769,971 753,971\" fill=\"#B2A898\"/>\n<circle cx=\"809\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"798,1007 820,1007 817,971 801,971\" fill=\"#B2A898\"/>\n<circle cx=\"891\" cy=\"962\" r=\"9\" fill=\"#A89E90\"/>\n<polygon points=\"880,1007 902,1007 899,971 883,971\" fill=\"#B2A898\"/>\n<circle cx=\"81\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"68,1090 94,1090 90,1046 72,1046\" fill=\"#B2A898\"/>\n<circle cx=\"143\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"130,1090 156,1090 152,1046 134,1046\" fill=\"#B2A898\"/>\n<circle cx=\"269\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"256,1090 282,1090 278,1046 260,1046\" fill=\"#B2A898\"/>\n<circle cx=\"400\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"388,1090 412,1090 408,1046 392,1046\" fill=\"#B2A898\"/>\n<circle cx=\"487\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"474,1090 500,1090 496,1046 478,1046\" fill=\"#B2A898\"/>\n<circle cx=\"554\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"542,1090 566,1090 562,1046 546,1046\" fill=\"#B2A898\"/>\n<circle cx=\"672\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"660,1090 684,1090 680,1046 664,1046\" fill=\"#B2A898\"/>\n<circle cx=\"760\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"748,1090 772,1090 768,1046 752,1046\" fill=\"#B2A898\"/>\n<circle cx=\"822\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"810,1090 834,1090 830,1046 814,1046\" fill=\"#B2A898\"/>\n<circle cx=\"877\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"864,1090 890,1090 886,1046 868,1046\" fill=\"#B2A898\"/>\n<circle cx=\"948\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"936,1090 960,1090 956,1046 940,1046\" fill=\"#B2A898\"/>\n<circle cx=\"1036\" cy=\"1036\" r=\"10\" fill=\"#A89E90\"/>\n<polygon points=\"1024,1090 1048,1090 1044,1046 1028,1046\" fill=\"#B2A898\"/>\n<circle cx=\"67\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"52,1173 82,1173 77,1123 57,1123\" fill=\"#B2A898\"/>\n<circle cx=\"265\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"250,1173 280,1173 275,1123 255,1123\" fill=\"#B2A898\"/>\n<circle cx=\"354\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"339,1173 369,1173 364,1123 344,1123\" fill=\"#B2A898\"/>\n<circle cx=\"471\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"456,1173 486,1173 481,1123 461,1123\" fill=\"#B2A898\"/>\n<circle cx=\"538\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"523,1173 553,1173 548,1123 528,1123\" fill=\"#B2A898\"/>\n<circle cx=\"614\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"599,1173 629,1173 624,1123 604,1123\" fill=\"#B2A898\"/>\n<circle cx=\"685\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"670,1173 700,1173 695,1123 675,1123\" fill=\"#B2A898\"/>\n<circle cx=\"741\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"726,1173 756,1173 751,1123 731,1123\" fill=\"#B2A898\"/>\n<circle cx=\"822\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"807,1173 837,1173 832,1123 812,1123\" fill=\"#B2A898\"/>\n<circle cx=\"889\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"874,1173 904,1173 899,1123 879,1123\" fill=\"#B2A898\"/>\n<circle cx=\"1026\" cy=\"1111\" r=\"12\" fill=\"#A89E90\"/>\n<polygon points=\"1011,1173 1041,1173 1036,1123 1016,1123\" fill=\"#B2A898\"/>\n<circle cx=\"84\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"68,1256 100,1256 95,1198 73,1198\" fill=\"#B2A898\"/>\n<circle cx=\"133\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"117,1256 149,1256 144,1198 122,1198\" fill=\"#B2A898\"/>\n<circle cx=\"209\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"193,1256 225,1256 220,1198 198,1198\" fill=\"#B2A898\"/>\n<circle cx=\"285\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"269,1256 301,1256 296,1198 274,1198\" fill=\"#B2A898\"/>\n<circle cx=\"413\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"397,1256 429,1256 424,1198 402,1198\" fill=\"#B2A898\"/>\n<circle cx=\"466\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"450,1256 482,1256 477,1198 455,1198\" fill=\"#B2A898\"/>\n<circle cx=\"555\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"539,1256 571,1256 566,1198 544,1198\" fill=\"#B2A898\"/>\n<circle cx=\"737\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"721,1256 753,1256 748,1198 726,1198\" fill=\"#B2A898\"/>\n<circle cx=\"824\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"808,1256 840,1256 835,1198 813,1198\" fill=\"#B2A898\"/>\n<circle cx=\"893\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"877,1256 909,1256 904,1198 882,1198\" fill=\"#B2A898\"/>\n<circle cx=\"951\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"935,1256 967,1256 962,1198 940,1198\" fill=\"#B2A898\"/>\n<circle cx=\"1022\" cy=\"1185\" r=\"13\" fill=\"#A89E90\"/>\n<polygon points=\"1006,1256 1038,1256 1033,1198 1011,1198\" fill=\"#B2A898\"/>\n<circle cx=\"82\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"63,1339 101,1339 95,1275 69,1275\" fill=\"#B2A898\"/>\n<circle cx=\"142\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"123,1339 161,1339 155,1275 129,1275\" fill=\"#B2A898\"/>\n<circle cx=\"220\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"201,1339 239,1339 233,1275 207,1275\" fill=\"#B2A898\"/>\n<circle cx=\"279\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"260,1339 298,1339 292,1275 266,1275\" fill=\"#B2A898\"/>\n<circle cx=\"347\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"328,1339 366,1339 360,1275 334,1275\" fill=\"#B2A898\"/>\n<circle cx=\"482\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"463,1339 501,1339 495,1275 469,1275\" fill=\"#B2A898\"/>\n<circle cx=\"619\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"600,1339 638,1339 632,1275 606,1275\" fill=\"#B2A898\"/>\n<circle cx=\"670\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"651,1339 689,1339 683,1275 657,1275\" fill=\"#B2A898\"/>\n<circle cx=\"819\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"800,1339 838,1339 832,1275 806,1275\" fill=\"#B2A898\"/>\n<circle cx=\"887\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"868,1339 906,1339 900,1275 874,1275\" fill=\"#B2A898\"/>\n<circle cx=\"1018\" cy=\"1260\" r=\"15\" fill=\"#A89E90\"/>\n<polygon points=\"999,1339 1037,1339 1031,1275 1005,1275\" fill=\"#B2A898\"/>\n<circle cx=\"138\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"117,1422 159,1422 152,1352 124,1352\" fill=\"#B2A898\"/>\n<circle cx=\"210\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"189,1422 231,1422 224,1352 196,1352\" fill=\"#B2A898\"/>\n<circle cx=\"343\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"322,1422 364,1422 357,1352 329,1352\" fill=\"#B2A898\"/>\n<circle cx=\"399\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"378,1422 420,1422 413,1352 385,1352\" fill=\"#B2A898\"/>\n<circle cx=\"485\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"464,1422 506,1422 499,1352 471,1352\" fill=\"#B2A898\"/>\n<circle cx=\"556\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"535,1422 577,1422 570,1352 542,1352\" fill=\"#B2A898\"/>\n<circle cx=\"671\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"650,1422 692,1422 685,1352 657,1352\" fill=\"#B2A898\"/>\n<circle cx=\"874\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"853,1422 895,1422 888,1352 860,1352\" fill=\"#B2A898\"/>\n<circle cx=\"963\" cy=\"1335\" r=\"17\" fill=\"#A89E90\"/>\n<polygon points=\"942,1422 984,1422 977,1352 949,1352\" fill=\"#B2A898\"/>\n<circle cx=\"62\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"40,1505 84,1505 77,1427 47,1427\" fill=\"#B2A898\"/>\n<circle cx=\"144\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"122,1505 166,1505 159,1427 129,1427\" fill=\"#B2A898\"/>\n<circle cx=\"349\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"326,1505 372,1505 364,1427 334,1427\" fill=\"#B2A898\"/>\n<circle cx=\"410\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"388,1505 432,1505 425,1427 395,1427\" fill=\"#B2A898\"/>\n<circle cx=\"483\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"460,1505 506,1505 498,1427 468,1427\" fill=\"#B2A898\"/>\n<circle cx=\"669\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"646,1505 692,1505 684,1427 654,1427\" fill=\"#B2A898\"/>\n<circle cx=\"751\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"728,1505 774,1505 766,1427 736,1427\" fill=\"#B2A898\"/>\n<circle cx=\"823\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"800,1505 846,1505 838,1427 808,1427\" fill=\"#B2A898\"/>\n<circle cx=\"892\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"870,1505 914,1505 907,1427 877,1427\" fill=\"#B2A898\"/>\n<circle cx=\"1017\" cy=\"1409\" r=\"18\" fill=\"#A89E90\"/>\n<polygon points=\"994,1505 1040,1505 1032,1427 1002,1427\" fill=\"#B2A898\"/> <polyline points=\"0,1920 540,1500 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/> </svg>\n</div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [
+    {
+     "params": {
+      "kind": "quantityDots",
+      "x": 240.0,
+      "y": 700.0,
+      "count": 57,
+      "cols": 10,
+      "compareCount": null,
+      "groupLabel": "suburban",
+      "compareLabel": null
+     },
+     "role": "muted",
+     "zone": "safe",
+     "claim_ids": []
+    }
+   ],
+   "ink": [],
+   "cameraPush": 0.35
+  },
+  {
+   "start": 30.482,
+   "end": 33.385,
+   "caption": "Most are commuters, counted twice a day.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\">\n   <div style=\"position:absolute;left:40px;top:820px;width:1000px;height:420px;\n        background:#C6BAA8;border:6px solid #78706A;border-radius:10px\"></div><div style=\"position:absolute;left:92px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:252px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:412px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:572px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:732px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:892px;top:880px;\n        width:120px;height:140px;background:#E8E4DA;border:4px solid #78706A;\n        border-radius:4px\"></div><div style=\"position:absolute;left:40px;top:1240px;width:1000px;height:50px;\n        background:#78706A\"></div><div style=\"position:absolute;left:162px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:382px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:622px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:842px;top:1270px;width:76px;\n        height:76px;border-radius:50%;background:#585046\"></div><div style=\"position:absolute;left:0;top:1370px;width:1080px;height:8px;background:#78706A\"></div>\n        <div style=\"position:absolute;left:0;top:1398px;width:1080px;height:8px;background:#78706A\"></div>\n   </div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [],
+   "ink": [],
+   "cameraPush": 0.3
+  },
+  {
+   "start": 33.385,
+   "end": 36.841,
+   "caption": "The true scale was never the thing that needed exaggerating.",
+   "headline": null,
+   "question": false,
+   "layers": [
+    {
+     "html": "<style>\n.ab{width:1080px;height:1920px;background:#F4EFE4;position:relative;\n    font-family:Georgia,'Times New Roman',serif;color:#23201C;overflow:hidden}\n.ab .kicker{position:absolute;left:0;right:0;text-align:center;\n    letter-spacing:.18em;font-size:34px;color:#8A8175;text-transform:uppercase}\n.ab .big{position:absolute;left:0;right:0;text-align:center;font-weight:700}\n.rail{position:absolute;left:0;right:0;bottom:0;height:940px}\n.rail i{position:absolute;background:#78706 2;transform-origin:50% 100%}\n</style>\n<div class=\"ab\"><div class=\"rail\"><i style=\"left:530px;top:1185px;width:19px;height:2px;background:#BAAA92\"></i><i style=\"left:517px;top:1194px;width:47px;height:2px;background:#BAAA92\"></i><i style=\"left:500px;top:1207px;width:80px;height:2px;background:#BAAA92\"></i><i style=\"left:482px;top:1222px;width:116px;height:2px;background:#BAAA92\"></i><i style=\"left:463px;top:1240px;width:155px;height:2px;background:#BAAA92\"></i><i style=\"left:442px;top:1261px;width:196px;height:2px;background:#BAAA92\"></i><i style=\"left:420px;top:1283px;width:239px;height:2px;background:#BAAA92\"></i><i style=\"left:398px;top:1308px;width:285px;height:3px;background:#BAAA92\"></i><i style=\"left:374px;top:1334px;width:332px;height:3px;background:#BAAA92\"></i><i style=\"left:350px;top:1362px;width:381px;height:3px;background:#BAAA92\"></i><i style=\"left:325px;top:1392px;width:431px;height:4px;background:#BAAA92\"></i><i style=\"left:299px;top:1424px;width:482px;height:4px;background:#BAAA92\"></i><i style=\"left:272px;top:1457px;width:535px;height:4px;background:#BAAA92\"></i><i style=\"left:245px;top:1492px;width:590px;height:5px;background:#BAAA92\"></i><i style=\"left:218px;top:1529px;width:645px;height:5px;background:#BAAA92\"></i><i style=\"left:189px;top:1567px;width:701px;height:6px;background:#BAAA92\"></i><i style=\"left:161px;top:1606px;width:759px;height:6px;background:#BAAA92\"></i><i style=\"left:131px;top:1647px;width:817px;height:6px;background:#BAAA92\"></i><i style=\"left:102px;top:1689px;width:877px;height:7px;background:#BAAA92\"></i><i style=\"left:71px;top:1733px;width:937px;height:7px;background:#BAAA92\"></i><i style=\"left:41px;top:1778px;width:999px;height:7px;background:#BAAA92\"></i><i style=\"left:10px;top:1824px;width:1061px;height:8px;background:#BAAA92\"></i><i style=\"left:-22px;top:1871px;width:1124px;height:8px;background:#BAAA92\"></i><i style=\"left:-54px;top:1920px;width:1188px;height:9px;background:#BAAA92\"></i><svg width=\"1080\" height=\"1920\" style=\"position:absolute;inset:0\"><polyline points=\"0,1920 540,1180 1080,1920\" fill=\"none\" stroke=\"#78706A\" stroke-width=\"9\"/></svg></div></div>\n",
+     "depth": 0.15,
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "motion": "none"
+    }
+   ],
+   "elements": [],
+   "ink": [],
+   "cameraPush": 0.25
+  }
+ ],
+ "words": [
+  {
+   "word": "You",
+   "start": 0.0,
+   "end": 0.342
+  },
+  {
+   "word": "have",
+   "start": 0.342,
+   "end": 0.684
+  },
+  {
+   "word": "heard",
+   "start": 0.684,
+   "end": 1.026
+  },
+  {
+   "word": "Indian",
+   "start": 1.026,
+   "end": 1.367
+  },
+  {
+   "word": "Railways",
+   "start": 1.367,
+   "end": 1.709
+  },
+  {
+   "word": "is",
+   "start": 1.709,
+   "end": 2.051
+  },
+  {
+   "word": "the",
+   "start": 2.051,
+   "end": 2.393
+  },
+  {
+   "word": "world's",
+   "start": 2.393,
+   "end": 2.735
+  },
+  {
+   "word": "biggest",
+   "start": 2.735,
+   "end": 3.077
+  },
+  {
+   "word": "employer.",
+   "start": 3.077,
+   "end": 3.419
+  },
+  {
+   "word": "It",
+   "start": 3.885,
+   "end": 4.221
+  },
+  {
+   "word": "is",
+   "start": 4.221,
+   "end": 4.558
+  },
+  {
+   "word": "not.",
+   "start": 4.558,
+   "end": 4.894
+  },
+  {
+   "word": "Walmart",
+   "start": 4.894,
+   "end": 5.23
+  },
+  {
+   "word": "is",
+   "start": 5.23,
+   "end": 5.567
+  },
+  {
+   "word": "roughly",
+   "start": 5.567,
+   "end": 5.903
+  },
+  {
+   "word": "one",
+   "start": 5.903,
+   "end": 6.24
+  },
+  {
+   "word": "point",
+   "start": 6.24,
+   "end": 6.576
+  },
+  {
+   "word": "seven",
+   "start": 6.576,
+   "end": 6.912
+  },
+  {
+   "word": "times",
+   "start": 6.912,
+   "end": 7.249
+  },
+  {
+   "word": "bigger.",
+   "start": 7.249,
+   "end": 7.585
+  },
+  {
+   "word": "The",
+   "start": 8.089,
+   "end": 8.39
+  },
+  {
+   "word": "real",
+   "start": 8.39,
+   "end": 8.69
+  },
+  {
+   "word": "figure",
+   "start": 8.69,
+   "end": 8.991
+  },
+  {
+   "word": "is",
+   "start": 8.991,
+   "end": 9.291
+  },
+  {
+   "word": "one",
+   "start": 9.291,
+   "end": 9.592
+  },
+  {
+   "word": "and",
+   "start": 9.592,
+   "end": 9.892
+  },
+  {
+   "word": "a",
+   "start": 9.892,
+   "end": 10.193
+  },
+  {
+   "word": "quarter",
+   "start": 10.193,
+   "end": 10.493
+  },
+  {
+   "word": "million",
+   "start": 10.493,
+   "end": 10.794
+  },
+  {
+   "word": "people.",
+   "start": 10.794,
+   "end": 11.094
+  },
+  {
+   "word": "Which",
+   "start": 11.505,
+   "end": 11.804
+  },
+  {
+   "word": "is",
+   "start": 11.804,
+   "end": 12.103
+  },
+  {
+   "word": "still",
+   "start": 12.103,
+   "end": 12.401
+  },
+  {
+   "word": "one",
+   "start": 12.401,
+   "end": 12.7
+  },
+  {
+   "word": "of",
+   "start": 12.7,
+   "end": 12.999
+  },
+  {
+   "word": "the",
+   "start": 12.999,
+   "end": 13.298
+  },
+  {
+   "word": "ten",
+   "start": 13.298,
+   "end": 13.597
+  },
+  {
+   "word": "largest",
+   "start": 13.597,
+   "end": 13.896
+  },
+  {
+   "word": "workforces",
+   "start": 13.896,
+   "end": 14.194
+  },
+  {
+   "word": "on",
+   "start": 14.194,
+   "end": 14.493
+  },
+  {
+   "word": "Earth.",
+   "start": 14.493,
+   "end": 14.792
+  },
+  {
+   "word": "Here",
+   "start": 15.24,
+   "end": 15.549
+  },
+  {
+   "word": "is",
+   "start": 15.549,
+   "end": 15.858
+  },
+  {
+   "word": "the",
+   "start": 15.858,
+   "end": 16.167
+  },
+  {
+   "word": "number",
+   "start": 16.167,
+   "end": 16.476
+  },
+  {
+   "word": "that",
+   "start": 16.476,
+   "end": 16.785
+  },
+  {
+   "word": "should",
+   "start": 16.785,
+   "end": 17.093
+  },
+  {
+   "word": "impress",
+   "start": 17.093,
+   "end": 17.402
+  },
+  {
+   "word": "you",
+   "start": 17.402,
+   "end": 17.711
+  },
+  {
+   "word": "instead.",
+   "start": 17.711,
+   "end": 18.02
+  },
+  {
+   "word": "Seven",
+   "start": 18.399,
+   "end": 18.75
+  },
+  {
+   "word": "point",
+   "start": 18.75,
+   "end": 19.101
+  },
+  {
+   "word": "four",
+   "start": 19.101,
+   "end": 19.453
+  },
+  {
+   "word": "billion",
+   "start": 19.453,
+   "end": 19.804
+  },
+  {
+   "word": "passenger",
+   "start": 19.804,
+   "end": 20.155
+  },
+  {
+   "word": "journeys",
+   "start": 20.155,
+   "end": 20.506
+  },
+  {
+   "word": "in",
+   "start": 20.506,
+   "end": 20.858
+  },
+  {
+   "word": "a",
+   "start": 20.858,
+   "end": 21.209
+  },
+  {
+   "word": "single",
+   "start": 21.209,
+   "end": 21.56
+  },
+  {
+   "word": "year.",
+   "start": 21.56,
+   "end": 21.911
+  },
+  {
+   "word": "Across",
+   "start": 22.391,
+   "end": 22.851
+  },
+  {
+   "word": "sixty-nine",
+   "start": 22.851,
+   "end": 23.311
+  },
+  {
+   "word": "thousand",
+   "start": 23.311,
+   "end": 23.772
+  },
+  {
+   "word": "kilometres",
+   "start": 23.772,
+   "end": 24.232
+  },
+  {
+   "word": "of",
+   "start": 24.232,
+   "end": 24.692
+  },
+  {
+   "word": "route.",
+   "start": 24.692,
+   "end": 25.152
+  },
+  {
+   "word": "About",
+   "start": 25.529,
+   "end": 25.95
+  },
+  {
+   "word": "twenty",
+   "start": 25.95,
+   "end": 26.371
+  },
+  {
+   "word": "million",
+   "start": 26.371,
+   "end": 26.792
+  },
+  {
+   "word": "every",
+   "start": 26.792,
+   "end": 27.212
+  },
+  {
+   "word": "day.",
+   "start": 27.212,
+   "end": 27.633
+  },
+  {
+   "word": "Though",
+   "start": 27.92,
+   "end": 28.296
+  },
+  {
+   "word": "those",
+   "start": 28.296,
+   "end": 28.672
+  },
+  {
+   "word": "are",
+   "start": 28.672,
+   "end": 29.047
+  },
+  {
+   "word": "journeys,",
+   "start": 29.047,
+   "end": 29.423
+  },
+  {
+   "word": "not",
+   "start": 29.423,
+   "end": 29.799
+  },
+  {
+   "word": "people.",
+   "start": 29.799,
+   "end": 30.175
+  },
+  {
+   "word": "Most",
+   "start": 30.482,
+   "end": 30.847
+  },
+  {
+   "word": "are",
+   "start": 30.847,
+   "end": 31.212
+  },
+  {
+   "word": "commuters,",
+   "start": 31.212,
+   "end": 31.577
+  },
+  {
+   "word": "counted",
+   "start": 31.577,
+   "end": 31.942
+  },
+  {
+   "word": "twice",
+   "start": 31.942,
+   "end": 32.307
+  },
+  {
+   "word": "a",
+   "start": 32.307,
+   "end": 32.672
+  },
+  {
+   "word": "day.",
+   "start": 32.672,
+   "end": 33.037
+  },
+  {
+   "word": "The",
+   "start": 33.385,
+   "end": 33.689
+  },
+  {
+   "word": "true",
+   "start": 33.689,
+   "end": 33.993
+  },
+  {
+   "word": "scale",
+   "start": 33.993,
+   "end": 34.297
+  },
+  {
+   "word": "was",
+   "start": 34.297,
+   "end": 34.602
+  },
+  {
+   "word": "never",
+   "start": 34.602,
+   "end": 34.906
+  },
+  {
+   "word": "the",
+   "start": 34.906,
+   "end": 35.21
+  },
+  {
+   "word": "thing",
+   "start": 35.21,
+   "end": 35.514
+  },
+  {
+   "word": "that",
+   "start": 35.514,
+   "end": 35.818
+  },
+  {
+   "word": "needed",
+   "start": 35.818,
+   "end": 36.122
+  },
+  {
+   "word": "exaggerating.",
+   "start": 36.122,
+   "end": 36.426
+  }
+ ]
+}
